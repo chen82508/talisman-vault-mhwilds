@@ -34,3 +34,6 @@ Thumbs.db
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# Generated seed SQL (rebuild with `pnpm db:seed:sql`)
+packages/db/seeds/generated/

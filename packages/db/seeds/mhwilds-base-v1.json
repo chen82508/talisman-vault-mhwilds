@@ -1,0 +1,2764 @@
+{
+  "rulesetVersion": "base-v1",
+  "updateNote": "25/08/15 在防具一洞-1,防具一洞-2,防具一洞-3 補上\"昏厥耐性\"",
+  "rulesets": [
+    {
+      "id": "r5",
+      "rulesetVersion": "base-v1",
+      "rarityCode": "R5",
+      "dropRatePercent": 59,
+      "nameEn": "Rarity 5 Talisman",
+      "nameJa": "未解の護石 (R5)",
+      "nameZhTw": "不明護石 (R5)",
+      "sortOrder": 1
+    },
+    {
+      "id": "r6",
+      "rulesetVersion": "base-v1",
+      "rarityCode": "R6",
+      "dropRatePercent": 27,
+      "nameEn": "Rarity 6 Talisman",
+      "nameJa": "史伝の護石 (R6)",
+      "nameZhTw": "史傳護石 (R6)",
+      "sortOrder": 2
+    },
+    {
+      "id": "r7",
+      "rulesetVersion": "base-v1",
+      "rarityCode": "R7",
+      "dropRatePercent": 11,
+      "nameEn": "Rarity 7 Talisman",
+      "nameJa": "秘歴の護石 (R7)",
+      "nameZhTw": "秘歷護石 (R7)",
+      "sortOrder": 3
+    },
+    {
+      "id": "r8",
+      "rulesetVersion": "base-v1",
+      "rarityCode": "R8",
+      "dropRatePercent": 3,
+      "nameEn": "Rarity 8 Talisman",
+      "nameJa": "栄世の護石 (R8)",
+      "nameZhTw": "榮世護石 (R8)",
+      "sortOrder": 4
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "weapon_skill_1",
+      "rulesetVersion": "base-v1",
+      "code": "weapon-1",
+      "slotCategory": "weapon",
+      "nameEn": "Weapon Skill Pool 1",
+      "nameJa": "武器スキル-1",
+      "nameZhTw": "武器技能-1",
+      "sortOrder": 1,
+      "skills": [
+        {
+          "id": "w1_attack_1",
+          "skillKey": "attack",
+          "level": 1,
+          "nameEn": "Attack Lv1",
+          "nameJa": "攻撃1",
+          "nameZhTw": "攻擊1"
+        },
+        {
+          "id": "w1_critical_eye_1",
+          "skillKey": "critical_eye",
+          "level": 1,
+          "nameEn": "Critical Eye Lv1",
+          "nameJa": "見切り1",
+          "nameZhTw": "看破1"
+        },
+        {
+          "id": "w1_fire_attack_1",
+          "skillKey": "fire_attack",
+          "level": 1,
+          "nameEn": "Fire Attack Lv1",
+          "nameJa": "火属性攻撃強化1",
+          "nameZhTw": "火屬性攻擊強化1"
+        },
+        {
+          "id": "w1_water_attack_1",
+          "skillKey": "water_attack",
+          "level": 1,
+          "nameEn": "Water Attack Lv1",
+          "nameJa": "水属性攻撃強化1",
+          "nameZhTw": "水屬性攻擊強化1"
+        },
+        {
+          "id": "w1_thunder_attack_1",
+          "skillKey": "thunder_attack",
+          "level": 1,
+          "nameEn": "Thunder Attack Lv1",
+          "nameJa": "雷属性攻撃強化1",
+          "nameZhTw": "雷屬性攻擊強化1"
+        },
+        {
+          "id": "w1_ice_attack_1",
+          "skillKey": "ice_attack",
+          "level": 1,
+          "nameEn": "Ice Attack Lv1",
+          "nameJa": "氷属性攻撃強化1",
+          "nameZhTw": "冰屬性攻擊強化1"
+        },
+        {
+          "id": "w1_dragon_attack_1",
+          "skillKey": "dragon_attack",
+          "level": 1,
+          "nameEn": "Dragon Attack Lv1",
+          "nameJa": "龍属性攻撃強化1",
+          "nameZhTw": "龍屬性攻擊強化1"
+        },
+        {
+          "id": "w1_poison_attack_1",
+          "skillKey": "poison_attack",
+          "level": 1,
+          "nameEn": "Poison Attack Lv1",
+          "nameJa": "毒属性攻撃強化1",
+          "nameZhTw": "毒屬性強化1"
+        },
+        {
+          "id": "w1_sleep_attack_1",
+          "skillKey": "sleep_attack",
+          "level": 1,
+          "nameEn": "Sleep Attack Lv1",
+          "nameJa": "睡眠属性強化1",
+          "nameZhTw": "睡眠屬性強化1"
+        },
+        {
+          "id": "w1_paralysis_attack_1",
+          "skillKey": "paralysis_attack",
+          "level": 1,
+          "nameEn": "Paralysis Attack Lv1",
+          "nameJa": "麻痺属性攻撃強化1",
+          "nameZhTw": "麻痺屬性強化1"
+        },
+        {
+          "id": "w1_blast_attack_1",
+          "skillKey": "blast_attack",
+          "level": 1,
+          "nameEn": "Blast Attack Lv1",
+          "nameJa": "爆破属性攻撃強化1",
+          "nameZhTw": "爆破屬性強化1"
+        },
+        {
+          "id": "w1_crit_element_1",
+          "skillKey": "crit_element",
+          "level": 1,
+          "nameEn": "Critical Element Lv1",
+          "nameJa": "会心撃【属性】1",
+          "nameZhTw": "會心擊【屬性】1"
+        },
+        {
+          "id": "w1_crit_status_1",
+          "skillKey": "crit_status",
+          "level": 1,
+          "nameEn": "Critical Status Lv1",
+          "nameJa": "会心撃【特殊】1",
+          "nameZhTw": "會心擊【特殊】1"
+        },
+        {
+          "id": "w1_crit_draw_1",
+          "skillKey": "crit_draw",
+          "level": 1,
+          "nameEn": "Critical Draw Lv1",
+          "nameJa": "抜刀術【技】1",
+          "nameZhTw": "拔刀術【技】1"
+        },
+        {
+          "id": "w1_punishing_draw_1",
+          "skillKey": "punishing_draw",
+          "level": 1,
+          "nameEn": "Punishing Draw Lv1",
+          "nameJa": "抜刀術【力】1",
+          "nameZhTw": "拔刀術【力】1"
+        },
+        {
+          "id": "w1_guard_1",
+          "skillKey": "guard",
+          "level": 1,
+          "nameEn": "Guard Lv1",
+          "nameJa": "ガード性能1",
+          "nameZhTw": "防禦性能1"
+        },
+        {
+          "id": "w1_guard_up_1",
+          "skillKey": "guard_up",
+          "level": 1,
+          "nameEn": "Guard Up Lv1",
+          "nameJa": "ガード強化1",
+          "nameZhTw": "防禦強化1"
+        },
+        {
+          "id": "w1_offensive_guard_1",
+          "skillKey": "offensive_guard",
+          "level": 1,
+          "nameEn": "Offensive Guard Lv1",
+          "nameJa": "攻めの守勢1",
+          "nameZhTw": "攻擊守勢1"
+        },
+        {
+          "id": "w1_artillery_1",
+          "skillKey": "artillery",
+          "level": 1,
+          "nameEn": "Artillery Lv1",
+          "nameJa": "砲術1",
+          "nameZhTw": "砲術1"
+        },
+        {
+          "id": "w1_load_shells_1",
+          "skillKey": "load_shells",
+          "level": 1,
+          "nameEn": "Load Shells Lv1",
+          "nameJa": "砲弾装填1",
+          "nameZhTw": "砲彈裝填1"
+        },
+        {
+          "id": "w1_handicraft_1",
+          "skillKey": "handicraft",
+          "level": 1,
+          "nameEn": "Handicraft Lv1",
+          "nameJa": "匠1",
+          "nameZhTw": "匠1"
+        },
+        {
+          "id": "w1_razor_sharp_1",
+          "skillKey": "razor_sharp",
+          "level": 1,
+          "nameEn": "Razor Sharp Lv1",
+          "nameJa": "業物1",
+          "nameZhTw": "利刃1"
+        },
+        {
+          "id": "w1_protective_polish_1",
+          "skillKey": "protective_polish",
+          "level": 1,
+          "nameEn": "Protective Polish Lv1",
+          "nameJa": "剛刃研磨1",
+          "nameZhTw": "剛刃研磨1"
+        },
+        {
+          "id": "w1_minds_eye_1",
+          "skillKey": "minds_eye",
+          "level": 1,
+          "nameEn": "Mind's Eye Lv1",
+          "nameJa": "心眼1",
+          "nameZhTw": "心眼1"
+        },
+        {
+          "id": "w1_speed_sharpening_1",
+          "skillKey": "speed_sharpening",
+          "level": 1,
+          "nameEn": "Speed Sharpening Lv1",
+          "nameJa": "砥石使用高速化1",
+          "nameZhTw": "砥石使用高速化1"
+        },
+        {
+          "id": "w1_focus_1",
+          "skillKey": "focus",
+          "level": 1,
+          "nameEn": "Focus Lv1",
+          "nameJa": "集中1",
+          "nameZhTw": "集中1"
+        },
+        {
+          "id": "w1_charge_master_1",
+          "skillKey": "charge_master",
+          "level": 1,
+          "nameEn": "Charge Master Lv1",
+          "nameJa": "チャージマスター1",
+          "nameZhTw": "蓄力大師1"
+        },
+        {
+          "id": "w1_power_prolonger_1",
+          "skillKey": "power_prolonger",
+          "level": 1,
+          "nameEn": "Power Prolonger Lv1",
+          "nameJa": "強化持続1",
+          "nameZhTw": "強化持續1"
+        },
+        {
+          "id": "w1_slugger_1",
+          "skillKey": "slugger",
+          "level": 1,
+          "nameEn": "Slugger Lv1",
+          "nameJa": "KO術1",
+          "nameZhTw": "KO術1"
+        },
+        {
+          "id": "w1_stamina_thief_1",
+          "skillKey": "stamina_thief",
+          "level": 1,
+          "nameEn": "Stamina Thief Lv1",
+          "nameJa": "スタミナ奪取1",
+          "nameZhTw": "奪取耐力1"
+        },
+        {
+          "id": "w1_hornblower_1",
+          "skillKey": "hornblower",
+          "level": 1,
+          "nameEn": "Horn Maestro Lv1",
+          "nameJa": "笛吹き名人1",
+          "nameZhTw": "吹笛名人1"
+        },
+        {
+          "id": "w1_special_ammo_boost_1",
+          "skillKey": "special_ammo_boost",
+          "level": 1,
+          "nameEn": "Special Ammo Boost Lv1",
+          "nameJa": "特殊射撃強化1",
+          "nameZhTw": "特殊射擊強化1"
+        },
+        {
+          "id": "w1_opening_shot_1",
+          "skillKey": "opening_shot",
+          "level": 1,
+          "nameEn": "Opening Shot Lv1",
+          "nameJa": "ファーストショット1",
+          "nameZhTw": "首發射擊1"
+        },
+        {
+          "id": "w1_tetrad_shot_1",
+          "skillKey": "tetrad_shot",
+          "level": 1,
+          "nameEn": "Tetrad Shot Lv1",
+          "nameJa": "フォースショット1",
+          "nameZhTw": "第四射擊1"
+        },
+        {
+          "id": "w1_ballistics_1",
+          "skillKey": "ballistics",
+          "level": 1,
+          "nameEn": "Ballistics Lv1",
+          "nameJa": "弾道強化1",
+          "nameZhTw": "彈道強化1"
+        },
+        {
+          "id": "w1_rapid_morph_1",
+          "skillKey": "rapid_morph",
+          "level": 1,
+          "nameEn": "Rapid Morph Lv1",
+          "nameJa": "高速変形1",
+          "nameZhTw": "高速變形1"
+        },
+        {
+          "id": "w1_bludgeoner_1",
+          "skillKey": "bludgeoner",
+          "level": 1,
+          "nameEn": "Bludgeoner Lv1",
+          "nameJa": "鈍器使い1",
+          "nameZhTw": "鈍器能手1"
+        }
+      ]
+    },
+    {
+      "id": "weapon_skill_2",
+      "rulesetVersion": "base-v1",
+      "code": "weapon-2",
+      "slotCategory": "weapon",
+      "nameEn": "Weapon Skill Pool 2",
+      "nameJa": "武器スキル-2",
+      "nameZhTw": "武器技能-2",
+      "sortOrder": 2,
+      "skills": [
+        {
+          "id": "w2_attack_2",
+          "skillKey": "attack",
+          "level": 2,
+          "nameEn": "Attack Lv2",
+          "nameJa": "攻撃2",
+          "nameZhTw": "攻擊2"
+        },
+        {
+          "id": "w2_critical_eye_2",
+          "skillKey": "critical_eye",
+          "level": 2,
+          "nameEn": "Critical Eye Lv2",
+          "nameJa": "見切り2",
+          "nameZhTw": "看破2"
+        },
+        {
+          "id": "w2_fire_attack_2",
+          "skillKey": "fire_attack",
+          "level": 2,
+          "nameEn": "Fire Attack Lv2",
+          "nameJa": "火属性攻撃強化2",
+          "nameZhTw": "火屬性攻擊強化2"
+        },
+        {
+          "id": "w2_water_attack_2",
+          "skillKey": "water_attack",
+          "level": 2,
+          "nameEn": "Water Attack Lv2",
+          "nameJa": "水属性攻撃強化2",
+          "nameZhTw": "水屬性攻擊強化2"
+        },
+        {
+          "id": "w2_thunder_attack_2",
+          "skillKey": "thunder_attack",
+          "level": 2,
+          "nameEn": "Thunder Attack Lv2",
+          "nameJa": "雷属性攻撃強化2",
+          "nameZhTw": "雷屬性攻擊強化2"
+        },
+        {
+          "id": "w2_ice_attack_2",
+          "skillKey": "ice_attack",
+          "level": 2,
+          "nameEn": "Ice Attack Lv2",
+          "nameJa": "氷属性攻撃強化2",
+          "nameZhTw": "冰屬性攻擊強化2"
+        },
+        {
+          "id": "w2_dragon_attack_2",
+          "skillKey": "dragon_attack",
+          "level": 2,
+          "nameEn": "Dragon Attack Lv2",
+          "nameJa": "龍属性攻撃強化2",
+          "nameZhTw": "龍屬性攻擊強化2"
+        },
+        {
+          "id": "w2_poison_attack_2",
+          "skillKey": "poison_attack",
+          "level": 2,
+          "nameEn": "Poison Attack Lv2",
+          "nameJa": "毒属性攻撃強化2",
+          "nameZhTw": "毒屬性攻擊強化2"
+        },
+        {
+          "id": "w2_sleep_attack_2",
+          "skillKey": "sleep_attack",
+          "level": 2,
+          "nameEn": "Sleep Attack Lv2",
+          "nameJa": "睡眠属性強化2",
+          "nameZhTw": "睡眠屬性強化2"
+        },
+        {
+          "id": "w2_paralysis_attack_2",
+          "skillKey": "paralysis_attack",
+          "level": 2,
+          "nameEn": "Paralysis Attack Lv2",
+          "nameJa": "麻痺属性攻撃強化2",
+          "nameZhTw": "麻痺屬性強化2"
+        },
+        {
+          "id": "w2_blast_attack_2",
+          "skillKey": "blast_attack",
+          "level": 2,
+          "nameEn": "Blast Attack Lv2",
+          "nameJa": "爆破属性攻撃強化2",
+          "nameZhTw": "爆破屬性強化2"
+        },
+        {
+          "id": "w2_crit_element_2",
+          "skillKey": "crit_element",
+          "level": 2,
+          "nameEn": "Critical Element Lv2",
+          "nameJa": "会心撃【属性】2",
+          "nameZhTw": "會心擊【屬性】2"
+        },
+        {
+          "id": "w2_crit_status_2",
+          "skillKey": "crit_status",
+          "level": 2,
+          "nameEn": "Critical Status Lv2",
+          "nameJa": "会心撃【特殊】2",
+          "nameZhTw": "會心擊【特殊】2"
+        },
+        {
+          "id": "w2_crit_draw_2",
+          "skillKey": "crit_draw",
+          "level": 2,
+          "nameEn": "Critical Draw Lv2",
+          "nameJa": "抜刀術【技】2",
+          "nameZhTw": "拔刀術【技】2"
+        },
+        {
+          "id": "w2_punishing_draw_2",
+          "skillKey": "punishing_draw",
+          "level": 2,
+          "nameEn": "Punishing Draw Lv2",
+          "nameJa": "抜刀術【力】2",
+          "nameZhTw": "拔刀術【力】2"
+        },
+        {
+          "id": "w2_guard_2",
+          "skillKey": "guard",
+          "level": 2,
+          "nameEn": "Guard Lv2",
+          "nameJa": "ガード性能2",
+          "nameZhTw": "防禦性能2"
+        },
+        {
+          "id": "w2_guard_up_2",
+          "skillKey": "guard_up",
+          "level": 2,
+          "nameEn": "Guard Up Lv2",
+          "nameJa": "ガード強化2",
+          "nameZhTw": "防禦強化2"
+        },
+        {
+          "id": "w2_offensive_guard_2",
+          "skillKey": "offensive_guard",
+          "level": 2,
+          "nameEn": "Offensive Guard Lv2",
+          "nameJa": "攻めの守勢2",
+          "nameZhTw": "攻擊守勢2"
+        },
+        {
+          "id": "w2_artillery_2",
+          "skillKey": "artillery",
+          "level": 2,
+          "nameEn": "Artillery Lv2",
+          "nameJa": "砲術2",
+          "nameZhTw": "砲術2"
+        },
+        {
+          "id": "w2_load_shells_2",
+          "skillKey": "load_shells",
+          "level": 2,
+          "nameEn": "Load Shells Lv2",
+          "nameJa": "砲弾装填2",
+          "nameZhTw": "砲彈裝填2"
+        },
+        {
+          "id": "w2_handicraft_2",
+          "skillKey": "handicraft",
+          "level": 2,
+          "nameEn": "Handicraft Lv2",
+          "nameJa": "匠2",
+          "nameZhTw": "匠2"
+        },
+        {
+          "id": "w2_razor_sharp_2",
+          "skillKey": "razor_sharp",
+          "level": 2,
+          "nameEn": "Razor Sharp Lv2",
+          "nameJa": "業物2",
+          "nameZhTw": "利刃2"
+        },
+        {
+          "id": "w2_protective_polish_2",
+          "skillKey": "protective_polish",
+          "level": 2,
+          "nameEn": "Protective Polish Lv2",
+          "nameJa": "剛刃研磨2",
+          "nameZhTw": "剛刃研磨2"
+        },
+        {
+          "id": "w2_minds_eye_2",
+          "skillKey": "minds_eye",
+          "level": 2,
+          "nameEn": "Mind's Eye Lv2",
+          "nameJa": "心眼2",
+          "nameZhTw": "心眼2"
+        },
+        {
+          "id": "w2_speed_sharpening_2",
+          "skillKey": "speed_sharpening",
+          "level": 2,
+          "nameEn": "Speed Sharpening Lv2",
+          "nameJa": "砥石使用高速化2",
+          "nameZhTw": "砥石使用高速化2"
+        },
+        {
+          "id": "w2_focus_2",
+          "skillKey": "focus",
+          "level": 2,
+          "nameEn": "Focus Lv2",
+          "nameJa": "集中2",
+          "nameZhTw": "集中2"
+        },
+        {
+          "id": "w2_charge_master_2",
+          "skillKey": "charge_master",
+          "level": 2,
+          "nameEn": "Charge Master Lv2",
+          "nameJa": "チャージマスター2",
+          "nameZhTw": "蓄力大師2"
+        },
+        {
+          "id": "w2_power_prolonger_2",
+          "skillKey": "power_prolonger",
+          "level": 2,
+          "nameEn": "Power Prolonger Lv2",
+          "nameJa": "強化持続2",
+          "nameZhTw": "強化持續2"
+        },
+        {
+          "id": "w2_slugger_2",
+          "skillKey": "slugger",
+          "level": 2,
+          "nameEn": "Slugger Lv2",
+          "nameJa": "KO術2",
+          "nameZhTw": "KO術2"
+        },
+        {
+          "id": "w2_stamina_thief_2",
+          "skillKey": "stamina_thief",
+          "level": 2,
+          "nameEn": "Stamina Thief Lv2",
+          "nameJa": "スタミナ奪取2",
+          "nameZhTw": "奪取耐力2"
+        },
+        {
+          "id": "w2_hornblower_2",
+          "skillKey": "hornblower",
+          "level": 2,
+          "nameEn": "Horn Maestro Lv2",
+          "nameJa": "笛吹き名人2",
+          "nameZhTw": "吹笛名人2"
+        },
+        {
+          "id": "w2_special_ammo_boost_2",
+          "skillKey": "special_ammo_boost",
+          "level": 2,
+          "nameEn": "Special Ammo Boost Lv2",
+          "nameJa": "特殊射撃強化2",
+          "nameZhTw": "特殊射擊強化2"
+        },
+        {
+          "id": "w2_opening_shot_2",
+          "skillKey": "opening_shot",
+          "level": 2,
+          "nameEn": "Opening Shot Lv2",
+          "nameJa": "ファーストショット2",
+          "nameZhTw": "首發射擊2"
+        },
+        {
+          "id": "w2_tetrad_shot_2",
+          "skillKey": "tetrad_shot",
+          "level": 2,
+          "nameEn": "Tetrad Shot Lv2",
+          "nameJa": "フォースショット2",
+          "nameZhTw": "第四射擊2"
+        },
+        {
+          "id": "w2_ballistics_2",
+          "skillKey": "ballistics",
+          "level": 2,
+          "nameEn": "Ballistics Lv2",
+          "nameJa": "弾道強化2",
+          "nameZhTw": "彈道強化2"
+        },
+        {
+          "id": "w2_rapid_morph_2",
+          "skillKey": "rapid_morph",
+          "level": 2,
+          "nameEn": "Rapid Morph Lv2",
+          "nameJa": "高速変形2",
+          "nameZhTw": "高速變形2"
+        },
+        {
+          "id": "w2_bludgeoner_2",
+          "skillKey": "bludgeoner",
+          "level": 2,
+          "nameEn": "Bludgeoner Lv2",
+          "nameJa": "鈍器使い2",
+          "nameZhTw": "鈍器能手2"
+        },
+        {
+          "id": "w2_exhaust_phial_1",
+          "skillKey": "exhaust_phial",
+          "level": 1,
+          "nameEn": "Exhaust Phial Switch Lv1",
+          "nameJa": "減気ビン追加1",
+          "nameZhTw": "減氣瓶追加1"
+        }
+      ]
+    },
+    {
+      "id": "weapon_skill_3",
+      "rulesetVersion": "base-v1",
+      "code": "weapon-3",
+      "slotCategory": "weapon",
+      "nameEn": "Weapon Skill Pool 3",
+      "nameJa": "武器スキル-3",
+      "nameZhTw": "武器技能-3",
+      "sortOrder": 3,
+      "skills": [
+        {
+          "id": "w3_attack_3",
+          "skillKey": "attack",
+          "level": 3,
+          "nameEn": "Attack Lv3",
+          "nameJa": "攻撃3",
+          "nameZhTw": "攻擊3"
+        },
+        {
+          "id": "w3_critical_eye_3",
+          "skillKey": "critical_eye",
+          "level": 3,
+          "nameEn": "Critical Eye Lv3",
+          "nameJa": "見切り3",
+          "nameZhTw": "看破3"
+        },
+        {
+          "id": "w3_fire_attack_3",
+          "skillKey": "fire_attack",
+          "level": 3,
+          "nameEn": "Fire Attack Lv3",
+          "nameJa": "火属性攻撃強化3",
+          "nameZhTw": "火屬性攻擊強化3"
+        },
+        {
+          "id": "w3_water_attack_3",
+          "skillKey": "water_attack",
+          "level": 3,
+          "nameEn": "Water Attack Lv3",
+          "nameJa": "水属性攻撃強化3",
+          "nameZhTw": "水屬性攻擊強化3"
+        },
+        {
+          "id": "w3_thunder_attack_3",
+          "skillKey": "thunder_attack",
+          "level": 3,
+          "nameEn": "Thunder Attack Lv3",
+          "nameJa": "雷属性攻撃強化3",
+          "nameZhTw": "雷屬性攻擊強化3"
+        },
+        {
+          "id": "w3_ice_attack_3",
+          "skillKey": "ice_attack",
+          "level": 3,
+          "nameEn": "Ice Attack Lv3",
+          "nameJa": "氷属性攻撃強化3",
+          "nameZhTw": "冰屬性攻擊強化3"
+        },
+        {
+          "id": "w3_dragon_attack_3",
+          "skillKey": "dragon_attack",
+          "level": 3,
+          "nameEn": "Dragon Attack Lv3",
+          "nameJa": "龍属性攻撃強化3",
+          "nameZhTw": "龍屬性攻擊強化3"
+        },
+        {
+          "id": "w3_poison_attack_3",
+          "skillKey": "poison_attack",
+          "level": 3,
+          "nameEn": "Poison Attack Lv3",
+          "nameJa": "毒属性攻撃強化3",
+          "nameZhTw": "毒屬性攻擊強化3"
+        },
+        {
+          "id": "w3_sleep_attack_3",
+          "skillKey": "sleep_attack",
+          "level": 3,
+          "nameEn": "Sleep Attack Lv3",
+          "nameJa": "睡眠属性強化3",
+          "nameZhTw": "睡眠屬性強化3"
+        },
+        {
+          "id": "w3_paralysis_attack_3",
+          "skillKey": "paralysis_attack",
+          "level": 3,
+          "nameEn": "Paralysis Attack Lv3",
+          "nameJa": "麻痺属性攻撃強化3",
+          "nameZhTw": "麻痺屬性強化3"
+        },
+        {
+          "id": "w3_blast_attack_3",
+          "skillKey": "blast_attack",
+          "level": 3,
+          "nameEn": "Blast Attack Lv3",
+          "nameJa": "爆破属性攻撃強化3",
+          "nameZhTw": "爆破屬性強化3"
+        },
+        {
+          "id": "w3_crit_element_3",
+          "skillKey": "crit_element",
+          "level": 3,
+          "nameEn": "Critical Element Lv3",
+          "nameJa": "会心撃【属性】3",
+          "nameZhTw": "會心擊【屬性】3"
+        },
+        {
+          "id": "w3_crit_status_3",
+          "skillKey": "crit_status",
+          "level": 3,
+          "nameEn": "Critical Status Lv3",
+          "nameJa": "会心撃【特殊】3",
+          "nameZhTw": "會心擊【特殊】3"
+        },
+        {
+          "id": "w3_crit_draw_3",
+          "skillKey": "crit_draw",
+          "level": 3,
+          "nameEn": "Critical Draw Lv3",
+          "nameJa": "抜刀術【技】3",
+          "nameZhTw": "拔刀術【技】3"
+        },
+        {
+          "id": "w3_punishing_draw_3",
+          "skillKey": "punishing_draw",
+          "level": 3,
+          "nameEn": "Punishing Draw Lv3",
+          "nameJa": "抜刀術【力】3",
+          "nameZhTw": "拔刀術【力】3"
+        },
+        {
+          "id": "w3_guard_3",
+          "skillKey": "guard",
+          "level": 3,
+          "nameEn": "Guard Lv3",
+          "nameJa": "ガード性能3",
+          "nameZhTw": "防禦性能3"
+        },
+        {
+          "id": "w3_guard_up_3",
+          "skillKey": "guard_up",
+          "level": 3,
+          "nameEn": "Guard Up Lv3",
+          "nameJa": "ガード強化3",
+          "nameZhTw": "防禦強化3"
+        },
+        {
+          "id": "w3_offensive_guard_3",
+          "skillKey": "offensive_guard",
+          "level": 3,
+          "nameEn": "Offensive Guard Lv3",
+          "nameJa": "攻めの守勢3",
+          "nameZhTw": "攻擊守勢3"
+        },
+        {
+          "id": "w3_artillery_3",
+          "skillKey": "artillery",
+          "level": 3,
+          "nameEn": "Artillery Lv3",
+          "nameJa": "砲術3",
+          "nameZhTw": "砲術3"
+        },
+        {
+          "id": "w3_handicraft_3",
+          "skillKey": "handicraft",
+          "level": 3,
+          "nameEn": "Handicraft Lv3",
+          "nameJa": "匠3",
+          "nameZhTw": "匠3"
+        },
+        {
+          "id": "w3_razor_sharp_3",
+          "skillKey": "razor_sharp",
+          "level": 3,
+          "nameEn": "Razor Sharp Lv3",
+          "nameJa": "業物3",
+          "nameZhTw": "利刃3"
+        },
+        {
+          "id": "w3_protective_polish_3",
+          "skillKey": "protective_polish",
+          "level": 3,
+          "nameEn": "Protective Polish Lv3",
+          "nameJa": "剛刃研磨3",
+          "nameZhTw": "剛刃研磨3"
+        },
+        {
+          "id": "w3_minds_eye_3",
+          "skillKey": "minds_eye",
+          "level": 3,
+          "nameEn": "Mind's Eye Lv3",
+          "nameJa": "心眼3",
+          "nameZhTw": "心眼3"
+        },
+        {
+          "id": "w3_focus_3",
+          "skillKey": "focus",
+          "level": 3,
+          "nameEn": "Focus Lv3",
+          "nameJa": "集中3",
+          "nameZhTw": "集中3"
+        },
+        {
+          "id": "w3_charge_master_3",
+          "skillKey": "charge_master",
+          "level": 3,
+          "nameEn": "Charge Master Lv3",
+          "nameJa": "チャージマスター3",
+          "nameZhTw": "蓄力大師3"
+        },
+        {
+          "id": "w3_power_prolonger_3",
+          "skillKey": "power_prolonger",
+          "level": 3,
+          "nameEn": "Power Prolonger Lv3",
+          "nameJa": "強化持続3",
+          "nameZhTw": "強化持續3"
+        },
+        {
+          "id": "w3_slugger_3",
+          "skillKey": "slugger",
+          "level": 3,
+          "nameEn": "Slugger Lv3",
+          "nameJa": "KO術3",
+          "nameZhTw": "KO術3"
+        },
+        {
+          "id": "w3_stamina_thief_3",
+          "skillKey": "stamina_thief",
+          "level": 3,
+          "nameEn": "Stamina Thief Lv3",
+          "nameJa": "スタミナ奪取3",
+          "nameZhTw": "奪取耐力3"
+        },
+        {
+          "id": "w3_opening_shot_3",
+          "skillKey": "opening_shot",
+          "level": 3,
+          "nameEn": "Opening Shot Lv3",
+          "nameJa": "ファーストショット3",
+          "nameZhTw": "首發射擊3"
+        },
+        {
+          "id": "w3_tetrad_shot_3",
+          "skillKey": "tetrad_shot",
+          "level": 3,
+          "nameEn": "Tetrad Shot Lv3",
+          "nameJa": "フォースショット3",
+          "nameZhTw": "第四射擊3"
+        },
+        {
+          "id": "w3_ballistics_3",
+          "skillKey": "ballistics",
+          "level": 3,
+          "nameEn": "Ballistics Lv3",
+          "nameJa": "弾道強化3",
+          "nameZhTw": "彈道強化3"
+        },
+        {
+          "id": "w3_rapid_morph_3",
+          "skillKey": "rapid_morph",
+          "level": 3,
+          "nameEn": "Rapid Morph Lv3",
+          "nameJa": "高速変形3",
+          "nameZhTw": "高速變形3"
+        },
+        {
+          "id": "w3_bludgeoner_3",
+          "skillKey": "bludgeoner",
+          "level": 3,
+          "nameEn": "Bludgeoner Lv3",
+          "nameJa": "鈍器使い3",
+          "nameZhTw": "鈍器能手3"
+        },
+        {
+          "id": "w3_masters_touch_1",
+          "skillKey": "masters_touch",
+          "level": 1,
+          "nameEn": "Master's Touch Lv1",
+          "nameJa": "達人芸1",
+          "nameZhTw": "達人藝1"
+        }
+      ]
+    },
+    {
+      "id": "weapon_skill_4",
+      "rulesetVersion": "base-v1",
+      "code": "weapon-4",
+      "slotCategory": "weapon",
+      "nameEn": "Weapon Skill Pool 4",
+      "nameJa": "武器スキル-4",
+      "nameZhTw": "武器技能-4",
+      "sortOrder": 4,
+      "skills": [
+        {
+          "id": "w4_attack_2",
+          "skillKey": "attack",
+          "level": 2,
+          "nameEn": "Attack Lv2",
+          "nameJa": "攻撃2",
+          "nameZhTw": "攻擊2"
+        },
+        {
+          "id": "w4_critical_eye_2",
+          "skillKey": "critical_eye",
+          "level": 2,
+          "nameEn": "Critical Eye Lv2",
+          "nameJa": "見切り2",
+          "nameZhTw": "看破2"
+        },
+        {
+          "id": "w4_fire_attack_2",
+          "skillKey": "fire_attack",
+          "level": 2,
+          "nameEn": "Fire Attack Lv2",
+          "nameJa": "火属性攻撃強化2",
+          "nameZhTw": "火屬性攻擊強化2"
+        },
+        {
+          "id": "w4_water_attack_2",
+          "skillKey": "water_attack",
+          "level": 2,
+          "nameEn": "Water Attack Lv2",
+          "nameJa": "水属性攻撃強化2",
+          "nameZhTw": "水屬性攻擊強化2"
+        },
+        {
+          "id": "w4_thunder_attack_2",
+          "skillKey": "thunder_attack",
+          "level": 2,
+          "nameEn": "Thunder Attack Lv2",
+          "nameJa": "雷属性攻撃強化2",
+          "nameZhTw": "雷屬性攻擊強化2"
+        },
+        {
+          "id": "w4_ice_attack_2",
+          "skillKey": "ice_attack",
+          "level": 2,
+          "nameEn": "Ice Attack Lv2",
+          "nameJa": "氷属性攻撃強化2",
+          "nameZhTw": "冰屬性攻擊強化2"
+        },
+        {
+          "id": "w4_dragon_attack_2",
+          "skillKey": "dragon_attack",
+          "level": 2,
+          "nameEn": "Dragon Attack Lv2",
+          "nameJa": "龍属性攻撃強化2",
+          "nameZhTw": "龍屬性攻擊強化2"
+        },
+        {
+          "id": "w4_poison_attack_2",
+          "skillKey": "poison_attack",
+          "level": 2,
+          "nameEn": "Poison Attack Lv2",
+          "nameJa": "毒属性攻撃強化2",
+          "nameZhTw": "毒屬性攻擊強化2"
+        },
+        {
+          "id": "w4_sleep_attack_2",
+          "skillKey": "sleep_attack",
+          "level": 2,
+          "nameEn": "Sleep Attack Lv2",
+          "nameJa": "睡眠属性強化2",
+          "nameZhTw": "睡眠屬性強化2"
+        },
+        {
+          "id": "w4_paralysis_attack_2",
+          "skillKey": "paralysis_attack",
+          "level": 2,
+          "nameEn": "Paralysis Attack Lv2",
+          "nameJa": "麻痺属性攻撃強化2",
+          "nameZhTw": "麻痺屬性強化2"
+        },
+        {
+          "id": "w4_blast_attack_2",
+          "skillKey": "blast_attack",
+          "level": 2,
+          "nameEn": "Blast Attack Lv2",
+          "nameJa": "爆破属性攻撃強化2",
+          "nameZhTw": "爆破屬性強化2"
+        },
+        {
+          "id": "w4_crit_element_2",
+          "skillKey": "crit_element",
+          "level": 2,
+          "nameEn": "Critical Element Lv2",
+          "nameJa": "会心撃【属性】2",
+          "nameZhTw": "會心擊【屬性】2"
+        },
+        {
+          "id": "w4_guard_2",
+          "skillKey": "guard",
+          "level": 2,
+          "nameEn": "Guard Lv2",
+          "nameJa": "ガード性能2",
+          "nameZhTw": "防禦性能2"
+        },
+        {
+          "id": "w4_guard_up_2",
+          "skillKey": "guard_up",
+          "level": 2,
+          "nameEn": "Guard Up Lv2",
+          "nameJa": "ガード強化2",
+          "nameZhTw": "防禦強化2"
+        },
+        {
+          "id": "w4_handicraft_2",
+          "skillKey": "handicraft",
+          "level": 2,
+          "nameEn": "Handicraft Lv2",
+          "nameJa": "匠2",
+          "nameZhTw": "匠2"
+        },
+        {
+          "id": "w4_razor_sharp_2",
+          "skillKey": "razor_sharp",
+          "level": 2,
+          "nameEn": "Razor Sharp Lv2",
+          "nameJa": "業物2",
+          "nameZhTw": "利刃2"
+        },
+        {
+          "id": "w4_protective_polish_2",
+          "skillKey": "protective_polish",
+          "level": 2,
+          "nameEn": "Protective Polish Lv2",
+          "nameJa": "剛刃研磨2",
+          "nameZhTw": "剛刃研磨2"
+        },
+        {
+          "id": "w4_opening_shot_2",
+          "skillKey": "opening_shot",
+          "level": 2,
+          "nameEn": "Opening Shot Lv2",
+          "nameJa": "ファーストショット2",
+          "nameZhTw": "首發射擊2"
+        },
+        {
+          "id": "w4_tetrad_shot_2",
+          "skillKey": "tetrad_shot",
+          "level": 2,
+          "nameEn": "Tetrad Shot Lv2",
+          "nameJa": "フォースショット2",
+          "nameZhTw": "第四射擊2"
+        },
+        {
+          "id": "w4_ballistics_2",
+          "skillKey": "ballistics",
+          "level": 2,
+          "nameEn": "Ballistics Lv2",
+          "nameJa": "弾道強化2",
+          "nameZhTw": "彈道強化2"
+        },
+        {
+          "id": "w4_critical_boost_1",
+          "skillKey": "critical_boost",
+          "level": 1,
+          "nameEn": "Critical Boost Lv1",
+          "nameJa": "超会心1",
+          "nameZhTw": "超會心1"
+        }
+      ]
+    },
+    {
+      "id": "armor_s1_1",
+      "rulesetVersion": "base-v1",
+      "code": "armor-1-1",
+      "slotCategory": "armor_1",
+      "nameEn": "Armor Slot 1 Pool 1",
+      "nameJa": "防具1スロ-1",
+      "nameZhTw": "防具一洞-1",
+      "sortOrder": 5,
+      "skills": [
+        {
+          "id": "a11_poison_res_1",
+          "skillKey": "poison_resistance",
+          "level": 1,
+          "nameEn": "Poison Resistance Lv1",
+          "nameJa": "毒耐性1",
+          "nameZhTw": "毒耐性1"
+        },
+        {
+          "id": "a11_sleep_res_1",
+          "skillKey": "sleep_resistance",
+          "level": 1,
+          "nameEn": "Sleep Resistance Lv1",
+          "nameJa": "睡眠耐性1",
+          "nameZhTw": "睡眠耐性1"
+        },
+        {
+          "id": "a11_paralysis_res_1",
+          "skillKey": "paralysis_resistance",
+          "level": 1,
+          "nameEn": "Paralysis Resistance Lv1",
+          "nameJa": "麻痺耐性1",
+          "nameZhTw": "麻痺耐性1"
+        },
+        {
+          "id": "a11_blast_res_1",
+          "skillKey": "blast_resistance",
+          "level": 1,
+          "nameEn": "Blast Resistance Lv1",
+          "nameJa": "爆破やられ耐性1",
+          "nameZhTw": "爆破異常耐性1"
+        },
+        {
+          "id": "a11_stun_res_1",
+          "skillKey": "stun_resistance",
+          "level": 1,
+          "nameEn": "Stun Resistance Lv1",
+          "nameJa": "気絶耐性1",
+          "nameZhTw": "昏厥耐性1"
+        },
+        {
+          "id": "a11_marathon_runner_1",
+          "skillKey": "marathon_runner",
+          "level": 1,
+          "nameEn": "Marathon Runner Lv1",
+          "nameJa": "ランナー1",
+          "nameZhTw": "跑者1"
+        },
+        {
+          "id": "a11_geology_1",
+          "skillKey": "geology",
+          "level": 1,
+          "nameEn": "Geology Lv1",
+          "nameJa": "地質学1",
+          "nameZhTw": "地質學1"
+        },
+        {
+          "id": "a11_quick_sheathe_1",
+          "skillKey": "quick_sheathe",
+          "level": 1,
+          "nameEn": "Quick Sheathe Lv1",
+          "nameJa": "納刀術1",
+          "nameZhTw": "收刀術1"
+        },
+        {
+          "id": "a11_item_prolonger_1",
+          "skillKey": "item_prolonger",
+          "level": 1,
+          "nameEn": "Item Prolonger Lv1",
+          "nameJa": "アイテム使用強化1",
+          "nameZhTw": "道具使用強化1"
+        },
+        {
+          "id": "a11_binding_res_1",
+          "skillKey": "binding_resistance",
+          "level": 1,
+          "nameEn": "Binding Resistance Lv1",
+          "nameJa": "拘束耐性1",
+          "nameZhTw": "束縛耐性1"
+        },
+        {
+          "id": "a11_free_meal_1",
+          "skillKey": "free_meal",
+          "level": 1,
+          "nameEn": "Free Meal Lv1",
+          "nameJa": "満足感1",
+          "nameZhTw": "滿足感1"
+        },
+        {
+          "id": "a11_flinch_free_1",
+          "skillKey": "flinch_free",
+          "level": 1,
+          "nameEn": "Flinch Free Lv1",
+          "nameJa": "ひるみ軽減1",
+          "nameZhTw": "減輕膽怯1"
+        },
+        {
+          "id": "a11_antivirus_1",
+          "skillKey": "antivirus",
+          "level": 1,
+          "nameEn": "Antivirus Lv1",
+          "nameJa": "無我の境地1",
+          "nameZhTw": "無我境界1"
+        },
+        {
+          "id": "a11_hunger_res_1",
+          "skillKey": "hunger_resistance",
+          "level": 1,
+          "nameEn": "Hunger Resistance Lv1",
+          "nameJa": "腹減り耐性1",
+          "nameZhTw": "飢餓耐性1"
+        },
+        {
+          "id": "a11_defense_boost_2",
+          "skillKey": "defense_boost",
+          "level": 2,
+          "nameEn": "Defense Boost Lv2",
+          "nameJa": "防御2",
+          "nameZhTw": "防禦2"
+        },
+        {
+          "id": "a11_bleeding_res_1",
+          "skillKey": "bleeding_resistance",
+          "level": 1,
+          "nameEn": "Bleeding Resistance Lv1",
+          "nameJa": "裂傷耐性1",
+          "nameZhTw": "裂傷耐性1"
+        },
+        {
+          "id": "a11_iron_skin_1",
+          "skillKey": "iron_skin",
+          "level": 1,
+          "nameEn": "Iron Skin Lv1",
+          "nameJa": "防御力DOWN耐性1",
+          "nameZhTw": "防禦力下降耐性1"
+        },
+        {
+          "id": "a11_stench_res_1",
+          "skillKey": "stench_resistance",
+          "level": 1,
+          "nameEn": "Stench Resistance Lv1",
+          "nameJa": "悪臭耐性1",
+          "nameZhTw": "惡臭耐性1"
+        },
+        {
+          "id": "a11_tremor_res_1",
+          "skillKey": "tremor_resistance",
+          "level": 1,
+          "nameEn": "Tremor Resistance Lv1",
+          "nameJa": "耐震1",
+          "nameZhTw": "耐震1"
+        },
+        {
+          "id": "a11_constitution_2",
+          "skillKey": "constitution",
+          "level": 2,
+          "nameEn": "Constitution Lv2",
+          "nameJa": "体術2",
+          "nameZhTw": "體術2"
+        },
+        {
+          "id": "a11_environmental_mastery_1",
+          "skillKey": "environmental_mastery",
+          "level": 1,
+          "nameEn": "Environmental Mastery Lv1",
+          "nameJa": "環境利用の知識1",
+          "nameZhTw": "環境利用知識1"
+        },
+        {
+          "id": "a11_bombardier_1",
+          "skillKey": "bombardier",
+          "level": 1,
+          "nameEn": "Bombardier Lv1",
+          "nameJa": "ボマー1",
+          "nameZhTw": "炸彈客1"
+        },
+        {
+          "id": "a11_divine_blessing_1",
+          "skillKey": "divine_blessing",
+          "level": 1,
+          "nameEn": "Divine Blessing Lv1",
+          "nameJa": "精霊の加護1",
+          "nameZhTw": "精靈加護1"
+        },
+        {
+          "id": "a11_recovery_up_1",
+          "skillKey": "recovery_up",
+          "level": 1,
+          "nameEn": "Recovery Up Lv1",
+          "nameJa": "体力回復量UP1",
+          "nameZhTw": "體力回復量上升1"
+        },
+        {
+          "id": "a11_recovery_speed_1",
+          "skillKey": "recovery_speed",
+          "level": 1,
+          "nameEn": "Recovery Speed Lv1",
+          "nameJa": "回復速度1",
+          "nameZhTw": "回復速度1"
+        },
+        {
+          "id": "a11_speed_eating_1",
+          "skillKey": "speed_eating",
+          "level": 1,
+          "nameEn": "Speed Eating Lv1",
+          "nameJa": "早食い1",
+          "nameZhTw": "快吃1"
+        },
+        {
+          "id": "a11_botanist_2",
+          "skillKey": "botanist",
+          "level": 2,
+          "nameEn": "Botanist Lv2",
+          "nameJa": "植生学2",
+          "nameZhTw": "植生學2"
+        },
+        {
+          "id": "a11_windproof_1",
+          "skillKey": "windproof",
+          "level": 1,
+          "nameEn": "Windproof Lv1",
+          "nameJa": "風圧耐性1",
+          "nameZhTw": "風壓耐性1"
+        },
+        {
+          "id": "a11_wide_range_2",
+          "skillKey": "wide_range",
+          "level": 2,
+          "nameEn": "Wide-Range Lv2",
+          "nameJa": "広域化2",
+          "nameZhTw": "廣域化2"
+        },
+        {
+          "id": "a11_intimidator_1",
+          "skillKey": "intimidator",
+          "level": 1,
+          "nameEn": "Intimidator Lv1",
+          "nameJa": "威嚇1",
+          "nameZhTw": "威嚇1"
+        },
+        {
+          "id": "a11_aquatic_oilsilt_1",
+          "skillKey": "aquatic_oilsilt_mobility",
+          "level": 1,
+          "nameEn": "Aquatic/Oilsilt Mobility Lv1",
+          "nameJa": "水場・油泥適応1",
+          "nameZhTw": "適應水域/油泥1"
+        },
+        {
+          "id": "a11_fire_res_1",
+          "skillKey": "fire_resistance",
+          "level": 1,
+          "nameEn": "Fire Resistance Lv1",
+          "nameJa": "火耐性1",
+          "nameZhTw": "火耐性1"
+        },
+        {
+          "id": "a11_water_res_1",
+          "skillKey": "water_resistance",
+          "level": 1,
+          "nameEn": "Water Resistance Lv1",
+          "nameJa": "水耐性1",
+          "nameZhTw": "水耐性1"
+        },
+        {
+          "id": "a11_thunder_res_1",
+          "skillKey": "thunder_resistance",
+          "level": 1,
+          "nameEn": "Thunder Resistance Lv1",
+          "nameJa": "雷耐性1",
+          "nameZhTw": "雷耐性1"
+        },
+        {
+          "id": "a11_ice_res_1",
+          "skillKey": "ice_resistance",
+          "level": 1,
+          "nameEn": "Ice Resistance Lv1",
+          "nameJa": "氷耐性1",
+          "nameZhTw": "冰耐性1"
+        },
+        {
+          "id": "a11_dragon_res_1",
+          "skillKey": "dragon_resistance",
+          "level": 1,
+          "nameEn": "Dragon Resistance Lv1",
+          "nameJa": "龍耐性1",
+          "nameZhTw": "龍耐性1"
+        },
+        {
+          "id": "a11_adaptability_1",
+          "skillKey": "adaptability",
+          "level": 1,
+          "nameEn": "Adaptability Lv1",
+          "nameJa": "環境適応1",
+          "nameZhTw": "適應環境1"
+        }
+      ]
+    },
+    {
+      "id": "armor_s1_2",
+      "rulesetVersion": "base-v1",
+      "code": "armor-1-2",
+      "slotCategory": "armor_1",
+      "nameEn": "Armor Slot 1 Pool 2",
+      "nameJa": "防具1スロ-2",
+      "nameZhTw": "防具一洞-2",
+      "sortOrder": 6,
+      "skills": [
+        {
+          "id": "a12_poison_res_2",
+          "skillKey": "poison_resistance",
+          "level": 2,
+          "nameEn": "Poison Resistance Lv2",
+          "nameJa": "毒耐性2",
+          "nameZhTw": "毒耐性2"
+        },
+        {
+          "id": "a12_sleep_res_2",
+          "skillKey": "sleep_resistance",
+          "level": 2,
+          "nameEn": "Sleep Resistance Lv2",
+          "nameJa": "睡眠耐性2",
+          "nameZhTw": "睡眠耐性2"
+        },
+        {
+          "id": "a12_paralysis_res_2",
+          "skillKey": "paralysis_resistance",
+          "level": 2,
+          "nameEn": "Paralysis Resistance Lv2",
+          "nameJa": "麻痺耐性2",
+          "nameZhTw": "麻痺耐性2"
+        },
+        {
+          "id": "a12_blast_res_2",
+          "skillKey": "blast_resistance",
+          "level": 2,
+          "nameEn": "Blast Resistance Lv2",
+          "nameJa": "爆破やられ耐性2",
+          "nameZhTw": "爆破異常耐性2"
+        },
+        {
+          "id": "a12_stun_res_2",
+          "skillKey": "stun_resistance",
+          "level": 2,
+          "nameEn": "Stun Resistance Lv2",
+          "nameJa": "気絶耐性2",
+          "nameZhTw": "昏厥耐性2"
+        },
+        {
+          "id": "a12_marathon_runner_2",
+          "skillKey": "marathon_runner",
+          "level": 2,
+          "nameEn": "Marathon Runner Lv2",
+          "nameJa": "ランナー2",
+          "nameZhTw": "跑者2"
+        },
+        {
+          "id": "a12_geology_2",
+          "skillKey": "geology",
+          "level": 2,
+          "nameEn": "Geology Lv2",
+          "nameJa": "地質学2",
+          "nameZhTw": "地質學2"
+        },
+        {
+          "id": "a12_quick_sheathe_2",
+          "skillKey": "quick_sheathe",
+          "level": 2,
+          "nameEn": "Quick Sheathe Lv2",
+          "nameJa": "納刀術2",
+          "nameZhTw": "收刀術2"
+        },
+        {
+          "id": "a12_item_prolonger_2",
+          "skillKey": "item_prolonger",
+          "level": 2,
+          "nameEn": "Item Prolonger Lv2",
+          "nameJa": "アイテム使用強化2",
+          "nameZhTw": "道具使用強化2"
+        },
+        {
+          "id": "a12_binding_res_2",
+          "skillKey": "binding_resistance",
+          "level": 2,
+          "nameEn": "Binding Resistance Lv2",
+          "nameJa": "拘束耐性2",
+          "nameZhTw": "束縛耐性2"
+        },
+        {
+          "id": "a12_free_meal_2",
+          "skillKey": "free_meal",
+          "level": 2,
+          "nameEn": "Free Meal Lv2",
+          "nameJa": "満足感2",
+          "nameZhTw": "滿足感2"
+        },
+        {
+          "id": "a12_flinch_free_2",
+          "skillKey": "flinch_free",
+          "level": 2,
+          "nameEn": "Flinch Free Lv2",
+          "nameJa": "ひるみ軽減2",
+          "nameZhTw": "減輕膽怯2"
+        },
+        {
+          "id": "a12_antivirus_2",
+          "skillKey": "antivirus",
+          "level": 2,
+          "nameEn": "Antivirus Lv2",
+          "nameJa": "無我の境地2",
+          "nameZhTw": "無我境界2"
+        },
+        {
+          "id": "a12_hunger_res_2",
+          "skillKey": "hunger_resistance",
+          "level": 2,
+          "nameEn": "Hunger Resistance Lv2",
+          "nameJa": "腹減り耐性2",
+          "nameZhTw": "飢餓耐性2"
+        },
+        {
+          "id": "a12_defense_boost_3",
+          "skillKey": "defense_boost",
+          "level": 3,
+          "nameEn": "Defense Boost Lv3",
+          "nameJa": "防御3",
+          "nameZhTw": "防禦3"
+        },
+        {
+          "id": "a12_bleeding_res_2",
+          "skillKey": "bleeding_resistance",
+          "level": 2,
+          "nameEn": "Bleeding Resistance Lv2",
+          "nameJa": "裂傷耐性2",
+          "nameZhTw": "裂傷耐性2"
+        },
+        {
+          "id": "a12_iron_skin_2",
+          "skillKey": "iron_skin",
+          "level": 2,
+          "nameEn": "Iron Skin Lv2",
+          "nameJa": "防御力DOWN耐性2",
+          "nameZhTw": "防禦力下降耐性2"
+        },
+        {
+          "id": "a12_stench_res_2",
+          "skillKey": "stench_resistance",
+          "level": 2,
+          "nameEn": "Stench Resistance Lv2",
+          "nameJa": "悪臭耐性2",
+          "nameZhTw": "惡臭耐性2"
+        },
+        {
+          "id": "a12_tremor_res_2",
+          "skillKey": "tremor_resistance",
+          "level": 2,
+          "nameEn": "Tremor Resistance Lv2",
+          "nameJa": "耐震2",
+          "nameZhTw": "耐震2"
+        },
+        {
+          "id": "a12_constitution_3",
+          "skillKey": "constitution",
+          "level": 3,
+          "nameEn": "Constitution Lv3",
+          "nameJa": "体術3",
+          "nameZhTw": "體術3"
+        },
+        {
+          "id": "a12_environmental_mastery_2",
+          "skillKey": "environmental_mastery",
+          "level": 2,
+          "nameEn": "Environmental Mastery Lv2",
+          "nameJa": "環境利用の知識2",
+          "nameZhTw": "環境利用知識2"
+        },
+        {
+          "id": "a12_bombardier_2",
+          "skillKey": "bombardier",
+          "level": 2,
+          "nameEn": "Bombardier Lv2",
+          "nameJa": "ボマー2",
+          "nameZhTw": "炸彈客2"
+        },
+        {
+          "id": "a12_divine_blessing_2",
+          "skillKey": "divine_blessing",
+          "level": 2,
+          "nameEn": "Divine Blessing Lv2",
+          "nameJa": "精霊の加護2",
+          "nameZhTw": "精靈加護2"
+        },
+        {
+          "id": "a12_recovery_up_2",
+          "skillKey": "recovery_up",
+          "level": 2,
+          "nameEn": "Recovery Up Lv2",
+          "nameJa": "体力回復量UP2",
+          "nameZhTw": "體力回復量上升2"
+        },
+        {
+          "id": "a12_recovery_speed_2",
+          "skillKey": "recovery_speed",
+          "level": 2,
+          "nameEn": "Recovery Speed Lv2",
+          "nameJa": "回復速度2",
+          "nameZhTw": "回復速度2"
+        },
+        {
+          "id": "a12_speed_eating_2",
+          "skillKey": "speed_eating",
+          "level": 2,
+          "nameEn": "Speed Eating Lv2",
+          "nameJa": "早食い2",
+          "nameZhTw": "快吃2"
+        },
+        {
+          "id": "a12_botanist_3",
+          "skillKey": "botanist",
+          "level": 3,
+          "nameEn": "Botanist Lv3",
+          "nameJa": "植生学3",
+          "nameZhTw": "植生學3"
+        },
+        {
+          "id": "a12_windproof_2",
+          "skillKey": "windproof",
+          "level": 2,
+          "nameEn": "Windproof Lv2",
+          "nameJa": "風圧耐性2",
+          "nameZhTw": "風壓耐性2"
+        },
+        {
+          "id": "a12_wide_range_3",
+          "skillKey": "wide_range",
+          "level": 3,
+          "nameEn": "Wide-Range Lv3",
+          "nameJa": "広域化3",
+          "nameZhTw": "廣域化3"
+        },
+        {
+          "id": "a12_intimidator_2",
+          "skillKey": "intimidator",
+          "level": 2,
+          "nameEn": "Intimidator Lv2",
+          "nameJa": "威嚇2",
+          "nameZhTw": "威嚇2"
+        },
+        {
+          "id": "a12_aquatic_oilsilt_2",
+          "skillKey": "aquatic_oilsilt_mobility",
+          "level": 2,
+          "nameEn": "Aquatic/Oilsilt Mobility Lv2",
+          "nameJa": "水場・油泥適応2",
+          "nameZhTw": "適應水域/油泥2"
+        },
+        {
+          "id": "a12_fire_res_2",
+          "skillKey": "fire_resistance",
+          "level": 2,
+          "nameEn": "Fire Resistance Lv2",
+          "nameJa": "火耐性2",
+          "nameZhTw": "火耐性2"
+        },
+        {
+          "id": "a12_water_res_2",
+          "skillKey": "water_resistance",
+          "level": 2,
+          "nameEn": "Water Resistance Lv2",
+          "nameJa": "水耐性2",
+          "nameZhTw": "水耐性2"
+        },
+        {
+          "id": "a12_thunder_res_2",
+          "skillKey": "thunder_resistance",
+          "level": 2,
+          "nameEn": "Thunder Resistance Lv2",
+          "nameJa": "雷耐性2",
+          "nameZhTw": "雷耐性2"
+        },
+        {
+          "id": "a12_ice_res_2",
+          "skillKey": "ice_resistance",
+          "level": 2,
+          "nameEn": "Ice Resistance Lv2",
+          "nameJa": "氷耐性2",
+          "nameZhTw": "冰耐性2"
+        },
+        {
+          "id": "a12_dragon_res_2",
+          "skillKey": "dragon_resistance",
+          "level": 2,
+          "nameEn": "Dragon Resistance Lv2",
+          "nameJa": "龍耐性2",
+          "nameZhTw": "龍耐性2"
+        },
+        {
+          "id": "a12_adaptability_2",
+          "skillKey": "adaptability",
+          "level": 2,
+          "nameEn": "Adaptability Lv2",
+          "nameJa": "環境適応2",
+          "nameZhTw": "適應環境2"
+        }
+      ]
+    },
+    {
+      "id": "armor_s1_3",
+      "rulesetVersion": "base-v1",
+      "code": "armor-1-3",
+      "slotCategory": "armor_1",
+      "nameEn": "Armor Slot 1 Pool 3",
+      "nameJa": "防具1スロ-3",
+      "nameZhTw": "防具一洞-3",
+      "sortOrder": 7,
+      "skills": [
+        {
+          "id": "a13_poison_res_3",
+          "skillKey": "poison_resistance",
+          "level": 3,
+          "nameEn": "Poison Resistance Lv3",
+          "nameJa": "毒耐性3",
+          "nameZhTw": "毒耐性3"
+        },
+        {
+          "id": "a13_sleep_res_3",
+          "skillKey": "sleep_resistance",
+          "level": 3,
+          "nameEn": "Sleep Resistance Lv3",
+          "nameJa": "睡眠耐性3",
+          "nameZhTw": "睡眠耐性3"
+        },
+        {
+          "id": "a13_paralysis_res_3",
+          "skillKey": "paralysis_resistance",
+          "level": 3,
+          "nameEn": "Paralysis Resistance Lv3",
+          "nameJa": "麻痺耐性3",
+          "nameZhTw": "麻痺耐性3"
+        },
+        {
+          "id": "a13_blast_res_3",
+          "skillKey": "blast_resistance",
+          "level": 3,
+          "nameEn": "Blast Resistance Lv3",
+          "nameJa": "爆破やられ耐性3",
+          "nameZhTw": "爆破異常耐性3"
+        },
+        {
+          "id": "a13_stun_res_3",
+          "skillKey": "stun_resistance",
+          "level": 3,
+          "nameEn": "Stun Resistance Lv3",
+          "nameJa": "気絶耐性3",
+          "nameZhTw": "昏厥耐性3"
+        },
+        {
+          "id": "a13_marathon_runner_3",
+          "skillKey": "marathon_runner",
+          "level": 3,
+          "nameEn": "Marathon Runner Lv3",
+          "nameJa": "ランナー3",
+          "nameZhTw": "跑者3"
+        },
+        {
+          "id": "a13_geology_3",
+          "skillKey": "geology",
+          "level": 3,
+          "nameEn": "Geology Lv3",
+          "nameJa": "地質学3",
+          "nameZhTw": "地質學3"
+        },
+        {
+          "id": "a13_quick_sheathe_3",
+          "skillKey": "quick_sheathe",
+          "level": 3,
+          "nameEn": "Quick Sheathe Lv3",
+          "nameJa": "納刀術3",
+          "nameZhTw": "收刀術3"
+        },
+        {
+          "id": "a13_item_prolonger_3",
+          "skillKey": "item_prolonger",
+          "level": 3,
+          "nameEn": "Item Prolonger Lv3",
+          "nameJa": "アイテム使用強化3",
+          "nameZhTw": "道具使用強化3"
+        },
+        {
+          "id": "a13_binding_res_3",
+          "skillKey": "binding_resistance",
+          "level": 3,
+          "nameEn": "Binding Resistance Lv3",
+          "nameJa": "拘束耐性3",
+          "nameZhTw": "束縛耐性3"
+        },
+        {
+          "id": "a13_free_meal_3",
+          "skillKey": "free_meal",
+          "level": 3,
+          "nameEn": "Free Meal Lv3",
+          "nameJa": "満足感3",
+          "nameZhTw": "滿足感3"
+        },
+        {
+          "id": "a13_flinch_free_3",
+          "skillKey": "flinch_free",
+          "level": 3,
+          "nameEn": "Flinch Free Lv3",
+          "nameJa": "ひるみ軽減3",
+          "nameZhTw": "減輕膽怯3"
+        },
+        {
+          "id": "a13_antivirus_3",
+          "skillKey": "antivirus",
+          "level": 3,
+          "nameEn": "Antivirus Lv3",
+          "nameJa": "無我の境地3",
+          "nameZhTw": "無我境界3"
+        },
+        {
+          "id": "a13_hunger_res_3",
+          "skillKey": "hunger_resistance",
+          "level": 3,
+          "nameEn": "Hunger Resistance Lv3",
+          "nameJa": "腹減り耐性3",
+          "nameZhTw": "飢餓耐性3"
+        },
+        {
+          "id": "a13_defense_boost_4",
+          "skillKey": "defense_boost",
+          "level": 4,
+          "nameEn": "Defense Boost Lv4",
+          "nameJa": "防御4",
+          "nameZhTw": "防禦4"
+        },
+        {
+          "id": "a13_bleeding_res_3",
+          "skillKey": "bleeding_resistance",
+          "level": 3,
+          "nameEn": "Bleeding Resistance Lv3",
+          "nameJa": "裂傷耐性3",
+          "nameZhTw": "裂傷耐性3"
+        },
+        {
+          "id": "a13_iron_skin_3",
+          "skillKey": "iron_skin",
+          "level": 3,
+          "nameEn": "Iron Skin Lv3",
+          "nameJa": "防御力DOWN耐性3",
+          "nameZhTw": "防禦力下降耐性3"
+        },
+        {
+          "id": "a13_tremor_res_3",
+          "skillKey": "tremor_resistance",
+          "level": 3,
+          "nameEn": "Tremor Resistance Lv3",
+          "nameJa": "耐震3",
+          "nameZhTw": "耐震3"
+        },
+        {
+          "id": "a13_constitution_4",
+          "skillKey": "constitution",
+          "level": 4,
+          "nameEn": "Constitution Lv4",
+          "nameJa": "体術4",
+          "nameZhTw": "體術4"
+        },
+        {
+          "id": "a13_environmental_mastery_3",
+          "skillKey": "environmental_mastery",
+          "level": 3,
+          "nameEn": "Environmental Mastery Lv3",
+          "nameJa": "環境利用の知識3",
+          "nameZhTw": "環境利用知識3"
+        },
+        {
+          "id": "a13_bombardier_3",
+          "skillKey": "bombardier",
+          "level": 3,
+          "nameEn": "Bombardier Lv3",
+          "nameJa": "ボマー3",
+          "nameZhTw": "炸彈客3"
+        },
+        {
+          "id": "a13_divine_blessing_3",
+          "skillKey": "divine_blessing",
+          "level": 3,
+          "nameEn": "Divine Blessing Lv3",
+          "nameJa": "精霊の加護3",
+          "nameZhTw": "精靈加護3"
+        },
+        {
+          "id": "a13_recovery_up_3",
+          "skillKey": "recovery_up",
+          "level": 3,
+          "nameEn": "Recovery Up Lv3",
+          "nameJa": "体力回復量UP3",
+          "nameZhTw": "體力回復量上升3"
+        },
+        {
+          "id": "a13_recovery_speed_3",
+          "skillKey": "recovery_speed",
+          "level": 3,
+          "nameEn": "Recovery Speed Lv3",
+          "nameJa": "回復速度3",
+          "nameZhTw": "回復速度3"
+        },
+        {
+          "id": "a13_speed_eating_3",
+          "skillKey": "speed_eating",
+          "level": 3,
+          "nameEn": "Speed Eating Lv3",
+          "nameJa": "早食い3",
+          "nameZhTw": "快吃3"
+        },
+        {
+          "id": "a13_botanist_4",
+          "skillKey": "botanist",
+          "level": 4,
+          "nameEn": "Botanist Lv4",
+          "nameJa": "植生学4",
+          "nameZhTw": "植生學4"
+        },
+        {
+          "id": "a13_windproof_3",
+          "skillKey": "windproof",
+          "level": 3,
+          "nameEn": "Windproof Lv3",
+          "nameJa": "風圧耐性3",
+          "nameZhTw": "風壓耐性3"
+        },
+        {
+          "id": "a13_wide_range_4",
+          "skillKey": "wide_range",
+          "level": 4,
+          "nameEn": "Wide-Range Lv4",
+          "nameJa": "広域化4",
+          "nameZhTw": "廣域化4"
+        },
+        {
+          "id": "a13_intimidator_3",
+          "skillKey": "intimidator",
+          "level": 3,
+          "nameEn": "Intimidator Lv3",
+          "nameJa": "威嚇3",
+          "nameZhTw": "威嚇3"
+        },
+        {
+          "id": "a13_fire_res_3",
+          "skillKey": "fire_resistance",
+          "level": 3,
+          "nameEn": "Fire Resistance Lv3",
+          "nameJa": "火耐性3",
+          "nameZhTw": "火耐性3"
+        },
+        {
+          "id": "a13_water_res_3",
+          "skillKey": "water_resistance",
+          "level": 3,
+          "nameEn": "Water Resistance Lv3",
+          "nameJa": "水耐性3",
+          "nameZhTw": "水耐性3"
+        },
+        {
+          "id": "a13_thunder_res_3",
+          "skillKey": "thunder_resistance",
+          "level": 3,
+          "nameEn": "Thunder Resistance Lv3",
+          "nameJa": "雷耐性3",
+          "nameZhTw": "雷耐性3"
+        },
+        {
+          "id": "a13_ice_res_3",
+          "skillKey": "ice_resistance",
+          "level": 3,
+          "nameEn": "Ice Resistance Lv3",
+          "nameJa": "氷耐性3",
+          "nameZhTw": "冰耐性3"
+        },
+        {
+          "id": "a13_dragon_res_3",
+          "skillKey": "dragon_resistance",
+          "level": 3,
+          "nameEn": "Dragon Resistance Lv3",
+          "nameJa": "龍耐性3",
+          "nameZhTw": "龍耐性3"
+        }
+      ]
+    },
+    {
+      "id": "armor_s2_1",
+      "rulesetVersion": "base-v1",
+      "code": "armor-2-1",
+      "slotCategory": "armor_2",
+      "nameEn": "Armor Slot 2 Pool 1",
+      "nameJa": "防具2スロ-1",
+      "nameZhTw": "防具二洞-1",
+      "sortOrder": 8,
+      "skills": [
+        {
+          "id": "a21_earplugs_1",
+          "skillKey": "earplugs",
+          "level": 1,
+          "nameEn": "Earplugs Lv1",
+          "nameJa": "耳栓1",
+          "nameZhTw": "耳塞1"
+        },
+        {
+          "id": "a21_tool_specialist_2",
+          "skillKey": "tool_specialist",
+          "level": 2,
+          "nameEn": "Tool Specialist Lv2",
+          "nameJa": "整備2",
+          "nameZhTw": "整備2"
+        },
+        {
+          "id": "a21_mushroomancer_1",
+          "skillKey": "mushroomancer",
+          "level": 1,
+          "nameEn": "Mushroomancer Lv1",
+          "nameJa": "キノコ大好き1",
+          "nameZhTw": "最愛菇類1"
+        },
+        {
+          "id": "a21_peak_performance_1",
+          "skillKey": "peak_performance",
+          "level": 1,
+          "nameEn": "Peak Performance Lv1",
+          "nameJa": "フルチャージ1",
+          "nameZhTw": "無傷1"
+        },
+        {
+          "id": "a21_evade_extender_1",
+          "skillKey": "evade_extender",
+          "level": 1,
+          "nameEn": "Evade Extender Lv1",
+          "nameJa": "回避距離UP1",
+          "nameZhTw": "迴避距離上升1"
+        },
+        {
+          "id": "a21_coalescence_1",
+          "skillKey": "coalescence",
+          "level": 1,
+          "nameEn": "Coalescence Lv1",
+          "nameJa": "災禍転福1",
+          "nameZhTw": "轉禍為福1"
+        },
+        {
+          "id": "a21_counterstrike_1",
+          "skillKey": "counterstrike",
+          "level": 1,
+          "nameEn": "Counterstrike Lv1",
+          "nameJa": "逆襲1",
+          "nameZhTw": "逆襲1"
+        },
+        {
+          "id": "a21_heroics_2",
+          "skillKey": "heroics",
+          "level": 2,
+          "nameEn": "Heroics Lv2",
+          "nameJa": "火事場力2",
+          "nameZhTw": "火場怪力2"
+        },
+        {
+          "id": "a21_maximum_might_1",
+          "skillKey": "maximum_might",
+          "level": 1,
+          "nameEn": "Maximum Might Lv1",
+          "nameJa": "渾身1",
+          "nameZhTw": "精神抖擻1"
+        },
+        {
+          "id": "a21_stamina_surge_1",
+          "skillKey": "stamina_surge",
+          "level": 1,
+          "nameEn": "Stamina Surge Lv1",
+          "nameJa": "スタミナ急速回復1",
+          "nameZhTw": "耐力急速回復1"
+        },
+        {
+          "id": "a21_blight_res_1",
+          "skillKey": "blight_resistance",
+          "level": 1,
+          "nameEn": "Blight Resistance Lv1",
+          "nameJa": "属性やられ耐性1",
+          "nameZhTw": "屬性異常耐性1"
+        },
+        {
+          "id": "a21_evade_window_2",
+          "skillKey": "evade_window",
+          "level": 2,
+          "nameEn": "Evade Window Lv2",
+          "nameJa": "回避性能2",
+          "nameZhTw": "迴避性能2"
+        },
+        {
+          "id": "a21_ambush_1",
+          "skillKey": "ambush",
+          "level": 1,
+          "nameEn": "Ambush Lv1",
+          "nameJa": "急襲1",
+          "nameZhTw": "急襲1"
+        },
+        {
+          "id": "a21_partbreaker_1",
+          "skillKey": "partbreaker",
+          "level": 1,
+          "nameEn": "Partbreaker Lv1",
+          "nameJa": "破壊王1",
+          "nameZhTw": "破壞王1"
+        },
+        {
+          "id": "a21_resentment_1",
+          "skillKey": "resentment",
+          "level": 1,
+          "nameEn": "Resentment Lv1",
+          "nameJa": "怨恨1",
+          "nameZhTw": "怨恨1"
+        }
+      ]
+    },
+    {
+      "id": "armor_s2_2",
+      "rulesetVersion": "base-v1",
+      "code": "armor-2-2",
+      "slotCategory": "armor_2",
+      "nameEn": "Armor Slot 2 Pool 2",
+      "nameJa": "防具2スロ-2",
+      "nameZhTw": "防具二洞-2",
+      "sortOrder": 9,
+      "skills": [
+        {
+          "id": "a22_earplugs_2",
+          "skillKey": "earplugs",
+          "level": 2,
+          "nameEn": "Earplugs Lv2",
+          "nameJa": "耳栓2",
+          "nameZhTw": "耳塞2"
+        },
+        {
+          "id": "a22_tool_specialist_3",
+          "skillKey": "tool_specialist",
+          "level": 3,
+          "nameEn": "Tool Specialist Lv3",
+          "nameJa": "整備3",
+          "nameZhTw": "整備3"
+        },
+        {
+          "id": "a22_mushroomancer_2",
+          "skillKey": "mushroomancer",
+          "level": 2,
+          "nameEn": "Mushroomancer Lv2",
+          "nameJa": "キノコ大好き2",
+          "nameZhTw": "最愛菇類2"
+        },
+        {
+          "id": "a22_peak_performance_2",
+          "skillKey": "peak_performance",
+          "level": 2,
+          "nameEn": "Peak Performance Lv2",
+          "nameJa": "フルチャージ2",
+          "nameZhTw": "無傷2"
+        },
+        {
+          "id": "a22_evade_extender_2",
+          "skillKey": "evade_extender",
+          "level": 2,
+          "nameEn": "Evade Extender Lv2",
+          "nameJa": "回避距離UP2",
+          "nameZhTw": "迴避距離上升2"
+        },
+        {
+          "id": "a22_coalescence_2",
+          "skillKey": "coalescence",
+          "level": 2,
+          "nameEn": "Coalescence Lv2",
+          "nameJa": "災禍転福2",
+          "nameZhTw": "轉禍為福2"
+        },
+        {
+          "id": "a22_counterstrike_2",
+          "skillKey": "counterstrike",
+          "level": 2,
+          "nameEn": "Counterstrike Lv2",
+          "nameJa": "逆襲2",
+          "nameZhTw": "逆襲2"
+        },
+        {
+          "id": "a22_heroics_3",
+          "skillKey": "heroics",
+          "level": 3,
+          "nameEn": "Heroics Lv3",
+          "nameJa": "火事場力3",
+          "nameZhTw": "火場怪力3"
+        },
+        {
+          "id": "a22_maximum_might_2",
+          "skillKey": "maximum_might",
+          "level": 2,
+          "nameEn": "Maximum Might Lv2",
+          "nameJa": "渾身2",
+          "nameZhTw": "精神抖擻2"
+        },
+        {
+          "id": "a22_stamina_surge_2",
+          "skillKey": "stamina_surge",
+          "level": 2,
+          "nameEn": "Stamina Surge Lv2",
+          "nameJa": "スタミナ急速回復2",
+          "nameZhTw": "耐力急速回復2"
+        },
+        {
+          "id": "a22_blight_res_2",
+          "skillKey": "blight_resistance",
+          "level": 2,
+          "nameEn": "Blight Resistance Lv2",
+          "nameJa": "属性やられ耐性2",
+          "nameZhTw": "屬性異常耐性2"
+        },
+        {
+          "id": "a22_evade_window_3",
+          "skillKey": "evade_window",
+          "level": 3,
+          "nameEn": "Evade Window Lv3",
+          "nameJa": "回避性能3",
+          "nameZhTw": "迴避性能3"
+        },
+        {
+          "id": "a22_ambush_2",
+          "skillKey": "ambush",
+          "level": 2,
+          "nameEn": "Ambush Lv2",
+          "nameJa": "急襲2",
+          "nameZhTw": "急襲2"
+        },
+        {
+          "id": "a22_partbreaker_2",
+          "skillKey": "partbreaker",
+          "level": 2,
+          "nameEn": "Partbreaker Lv2",
+          "nameJa": "破壊王2",
+          "nameZhTw": "破壞王2"
+        },
+        {
+          "id": "a22_resentment_2",
+          "skillKey": "resentment",
+          "level": 2,
+          "nameEn": "Resentment Lv2",
+          "nameJa": "怨恨2",
+          "nameZhTw": "怨恨2"
+        }
+      ]
+    },
+    {
+      "id": "armor_s3_1",
+      "rulesetVersion": "base-v1",
+      "code": "armor-3-1",
+      "slotCategory": "armor_3",
+      "nameEn": "Armor Slot 3 Pool 1",
+      "nameJa": "防具3スロ-1",
+      "nameZhTw": "防具三洞-1",
+      "sortOrder": 10,
+      "skills": [
+        {
+          "id": "a31_agitator_1",
+          "skillKey": "agitator",
+          "level": 1,
+          "nameEn": "Agitator Lv1",
+          "nameJa": "挑戦者1",
+          "nameZhTw": "挑戰者1"
+        },
+        {
+          "id": "a31_weakness_exploit_1",
+          "skillKey": "weakness_exploit",
+          "level": 1,
+          "nameEn": "Weakness Exploit Lv1",
+          "nameJa": "弱点特効1",
+          "nameZhTw": "弱點特效1"
+        },
+        {
+          "id": "a31_latent_power_1",
+          "skillKey": "latent_power",
+          "level": 1,
+          "nameEn": "Latent Power Lv1",
+          "nameJa": "力の解放1",
+          "nameZhTw": "力量解放1"
+        },
+        {
+          "id": "a31_burst_offensive_1",
+          "skillKey": "offensive",
+          "level": 1,
+          "nameEn": "Offensive Lv1",
+          "nameJa": "攻勢1",
+          "nameZhTw": "攻勢1"
+        },
+        {
+          "id": "a31_flayer_1",
+          "skillKey": "flayer",
+          "level": 1,
+          "nameEn": "Flayer Lv1",
+          "nameJa": "鎖刃刺撃1",
+          "nameZhTw": "鎖刃刺擊1"
+        },
+        {
+          "id": "a31_elemental_absorption_1",
+          "skillKey": "elemental_absorption",
+          "level": 1,
+          "nameEn": "Elemental Absorption Lv1",
+          "nameJa": "属性吸収1",
+          "nameZhTw": "屬性吸收1"
+        },
+        {
+          "id": "a31_convert_element_1",
+          "skillKey": "convert_element",
+          "level": 1,
+          "nameEn": "Convert Element Lv1",
+          "nameJa": "属性変換1",
+          "nameZhTw": "屬性轉換1"
+        },
+        {
+          "id": "a31_burst_1",
+          "skillKey": "burst",
+          "level": 1,
+          "nameEn": "Burst Lv1",
+          "nameJa": "連撃1",
+          "nameZhTw": "連擊1"
+        },
+        {
+          "id": "a31_adrenaline_rush_1",
+          "skillKey": "adrenaline_rush",
+          "level": 1,
+          "nameEn": "Adrenaline Rush Lv1",
+          "nameJa": "巧撃1",
+          "nameZhTw": "巧擊1"
+        }
+      ]
+    }
+  ],
+  "slotRules": [
+    {
+      "id": "r5_1",
+      "rarityId": "r5",
+      "slot1GroupId": "weapon_skill_1",
+      "slot2GroupId": "armor_s1_2",
+      "slot3GroupId": "armor_s1_2",
+      "validDecorations": ["[11]", "[2]", "[21]", "[3]"],
+      "sortOrder": 1
+    },
+    {
+      "id": "r5_2",
+      "rarityId": "r5",
+      "slot1GroupId": "weapon_skill_1",
+      "slot2GroupId": "armor_s1_3",
+      "slot3GroupId": null,
+      "validDecorations": ["[11]", "[2]", "[21]", "[3]"],
+      "sortOrder": 2
+    },
+    {
+      "id": "r5_3",
+      "rarityId": "r5",
+      "slot1GroupId": "weapon_skill_1",
+      "slot2GroupId": "armor_s2_1",
+      "slot3GroupId": "armor_s1_2",
+      "validDecorations": ["[11]", "[2]", "[21]", "[3]"],
+      "sortOrder": 3
+    },
+    {
+      "id": "r5_4",
+      "rarityId": "r5",
+      "slot1GroupId": "weapon_skill_1",
+      "slot2GroupId": "armor_s2_1",
+      "slot3GroupId": "armor_s2_1",
+      "validDecorations": ["[11]", "[2]", "[21]", "[3]"],
+      "sortOrder": 4
+    },
+    {
+      "id": "r5_5",
+      "rarityId": "r5",
+      "slot1GroupId": "weapon_skill_1",
+      "slot2GroupId": "armor_s2_2",
+      "slot3GroupId": null,
+      "validDecorations": ["[11]", "[2]", "[21]", "[3]"],
+      "sortOrder": 5
+    },
+    {
+      "id": "r5_6",
+      "rarityId": "r5",
+      "slot1GroupId": "weapon_skill_1",
+      "slot2GroupId": "armor_s3_1",
+      "slot3GroupId": null,
+      "validDecorations": ["[11]", "[2]", "[21]", "[3]"],
+      "sortOrder": 6
+    },
+
+    {
+      "id": "r6_1",
+      "rarityId": "r6",
+      "slot1GroupId": "weapon_skill_1",
+      "slot2GroupId": "weapon_skill_1",
+      "slot3GroupId": "armor_s1_3",
+      "validDecorations": ["[1]", "[11]", "[2]", "[21]"],
+      "sortOrder": 1
+    },
+    {
+      "id": "r6_2",
+      "rarityId": "r6",
+      "slot1GroupId": "weapon_skill_1",
+      "slot2GroupId": "weapon_skill_1",
+      "slot3GroupId": "armor_s3_1",
+      "validDecorations": ["[1]", "[11]", "[2]", "[21]"],
+      "sortOrder": 2
+    },
+    {
+      "id": "r6_3",
+      "rarityId": "r6",
+      "slot1GroupId": "weapon_skill_2",
+      "slot2GroupId": "armor_s1_2",
+      "slot3GroupId": "armor_s1_2",
+      "validDecorations": ["[1]", "[11]", "[2]", "[21]"],
+      "sortOrder": 3
+    },
+    {
+      "id": "r6_4",
+      "rarityId": "r6",
+      "slot1GroupId": "weapon_skill_2",
+      "slot2GroupId": "armor_s2_1",
+      "slot3GroupId": "armor_s1_2",
+      "validDecorations": ["[1]", "[11]", "[2]", "[21]"],
+      "sortOrder": 4
+    },
+    {
+      "id": "r6_5",
+      "rarityId": "r6",
+      "slot1GroupId": "weapon_skill_2",
+      "slot2GroupId": "armor_s2_1",
+      "slot3GroupId": "armor_s2_1",
+      "validDecorations": ["[1]", "[11]", "[2]", "[21]"],
+      "sortOrder": 5
+    },
+    {
+      "id": "r6_6",
+      "rarityId": "r6",
+      "slot1GroupId": "weapon_skill_2",
+      "slot2GroupId": "armor_s2_2",
+      "slot3GroupId": null,
+      "validDecorations": ["[1]", "[11]", "[2]", "[21]"],
+      "sortOrder": 6
+    },
+    {
+      "id": "r6_7",
+      "rarityId": "r6",
+      "slot1GroupId": "weapon_skill_2",
+      "slot2GroupId": "armor_s3_1",
+      "slot3GroupId": null,
+      "validDecorations": ["[1]", "[11]", "[2]", "[21]"],
+      "sortOrder": 7
+    },
+
+    {
+      "id": "r7_1",
+      "rarityId": "r7",
+      "slot1GroupId": "weapon_skill_2",
+      "slot2GroupId": "weapon_skill_1",
+      "slot3GroupId": "armor_s1_3",
+      "validDecorations": ["[1]", "[11]", "[2]"],
+      "sortOrder": 1
+    },
+    {
+      "id": "r7_2",
+      "rarityId": "r7",
+      "slot1GroupId": "weapon_skill_2",
+      "slot2GroupId": "weapon_skill_1",
+      "slot3GroupId": "armor_s2_1",
+      "validDecorations": ["[11]", "[2]", "[3]"],
+      "sortOrder": 2
+    },
+    {
+      "id": "r7_3",
+      "rarityId": "r7",
+      "slot1GroupId": "weapon_skill_2",
+      "slot2GroupId": "weapon_skill_1",
+      "slot3GroupId": "armor_s3_1",
+      "validDecorations": ["[1]", "[11]", "[2]"],
+      "sortOrder": 3
+    },
+    {
+      "id": "r7_4",
+      "rarityId": "r7",
+      "slot1GroupId": "weapon_skill_3",
+      "slot2GroupId": "armor_s1_2",
+      "slot3GroupId": "armor_s1_1",
+      "validDecorations": ["[1]", "[11]", "[2]"],
+      "sortOrder": 4
+    },
+    {
+      "id": "r7_5",
+      "rarityId": "r7",
+      "slot1GroupId": "weapon_skill_3",
+      "slot2GroupId": "armor_s1_3",
+      "slot3GroupId": null,
+      "validDecorations": ["[1]", "[11]", "[2]"],
+      "sortOrder": 5
+    },
+    {
+      "id": "r7_6",
+      "rarityId": "r7",
+      "slot1GroupId": "weapon_skill_3",
+      "slot2GroupId": "armor_s2_1",
+      "slot3GroupId": "armor_s1_1",
+      "validDecorations": ["[1]", "[11]", "[2]"],
+      "sortOrder": 6
+    },
+    {
+      "id": "r7_7",
+      "rarityId": "r7",
+      "slot1GroupId": "weapon_skill_3",
+      "slot2GroupId": "armor_s3_1",
+      "slot3GroupId": null,
+      "validDecorations": ["[1]", "[11]", "[2]"],
+      "sortOrder": 7
+    },
+    {
+      "id": "r7_8",
+      "rarityId": "r7",
+      "slot1GroupId": "weapon_skill_4",
+      "slot2GroupId": "weapon_skill_1",
+      "slot3GroupId": "weapon_skill_1",
+      "validDecorations": ["[1]", "[11]", "[2]"],
+      "sortOrder": 8
+    },
+
+    {
+      "id": "r8_1",
+      "rarityId": "r8",
+      "slot1GroupId": "weapon_skill_2",
+      "slot2GroupId": "weapon_skill_1",
+      "slot3GroupId": "armor_s1_3",
+      "validDecorations": ["[W1]", "[W11]", "[W111]"],
+      "sortOrder": 1
+    },
+    {
+      "id": "r8_2",
+      "rarityId": "r8",
+      "slot1GroupId": "weapon_skill_2",
+      "slot2GroupId": "weapon_skill_1",
+      "slot3GroupId": "armor_s2_1",
+      "validDecorations": ["[W1]", "[W11]", "[W111]"],
+      "sortOrder": 2
+    },
+    {
+      "id": "r8_3",
+      "rarityId": "r8",
+      "slot1GroupId": "weapon_skill_2",
+      "slot2GroupId": "weapon_skill_1",
+      "slot3GroupId": "armor_s3_1",
+      "validDecorations": ["[W1]", "[W11]", "[W111]"],
+      "sortOrder": 3
+    },
+    {
+      "id": "r8_4",
+      "rarityId": "r8",
+      "slot1GroupId": "weapon_skill_3",
+      "slot2GroupId": "armor_s1_2",
+      "slot3GroupId": "armor_s1_1",
+      "validDecorations": ["[W1]", "[W11]", "[W111]"],
+      "sortOrder": 4
+    },
+    {
+      "id": "r8_5",
+      "rarityId": "r8",
+      "slot1GroupId": "weapon_skill_3",
+      "slot2GroupId": "armor_s1_3",
+      "slot3GroupId": null,
+      "validDecorations": ["[W1]", "[W11]", "[W111]"],
+      "sortOrder": 5
+    },
+    {
+      "id": "r8_6",
+      "rarityId": "r8",
+      "slot1GroupId": "weapon_skill_3",
+      "slot2GroupId": "armor_s2_1",
+      "slot3GroupId": "armor_s1_1",
+      "validDecorations": ["[W1]", "[W11]", "[W111]"],
+      "sortOrder": 6
+    },
+    {
+      "id": "r8_7",
+      "rarityId": "r8",
+      "slot1GroupId": "weapon_skill_3",
+      "slot2GroupId": "armor_s3_1",
+      "slot3GroupId": null,
+      "validDecorations": ["[W1]", "[W11]", "[W111]"],
+      "sortOrder": 7
+    },
+    {
+      "id": "r8_8",
+      "rarityId": "r8",
+      "slot1GroupId": "weapon_skill_4",
+      "slot2GroupId": "weapon_skill_1",
+      "slot3GroupId": "weapon_skill_1",
+      "validDecorations": ["[W1]", "[W11]", "[W111]"],
+      "sortOrder": 8
+    }
+  ],
+  "weapons": [
+    {
+      "id": "great_sword",
+      "slug": "great-sword",
+      "nameEn": "Great Sword",
+      "nameJa": "大剣",
+      "nameZhTw": "大劍",
+      "sortOrder": 1
+    },
+    {
+      "id": "long_sword",
+      "slug": "long-sword",
+      "nameEn": "Long Sword",
+      "nameJa": "太刀",
+      "nameZhTw": "太刀",
+      "sortOrder": 2
+    },
+    {
+      "id": "sword_and_shield",
+      "slug": "sword-and-shield",
+      "nameEn": "Sword & Shield",
+      "nameJa": "片手剣",
+      "nameZhTw": "單手劍",
+      "sortOrder": 3
+    },
+    {
+      "id": "dual_blades",
+      "slug": "dual-blades",
+      "nameEn": "Dual Blades",
+      "nameJa": "双剣",
+      "nameZhTw": "雙劍",
+      "sortOrder": 4
+    },
+    {
+      "id": "hammer",
+      "slug": "hammer",
+      "nameEn": "Hammer",
+      "nameJa": "ハンマー",
+      "nameZhTw": "大錘",
+      "sortOrder": 5
+    },
+    {
+      "id": "hunting_horn",
+      "slug": "hunting-horn",
+      "nameEn": "Hunting Horn",
+      "nameJa": "狩猟笛",
+      "nameZhTw": "狩獵笛",
+      "sortOrder": 6
+    },
+    {
+      "id": "lance",
+      "slug": "lance",
+      "nameEn": "Lance",
+      "nameJa": "ランス",
+      "nameZhTw": "長槍",
+      "sortOrder": 7
+    },
+    {
+      "id": "gunlance",
+      "slug": "gunlance",
+      "nameEn": "Gunlance",
+      "nameJa": "ガンランス",
+      "nameZhTw": "銃槍",
+      "sortOrder": 8
+    },
+    {
+      "id": "switch_axe",
+      "slug": "switch-axe",
+      "nameEn": "Switch Axe",
+      "nameJa": "スラッシュアックス",
+      "nameZhTw": "斬擊斧",
+      "sortOrder": 9
+    },
+    {
+      "id": "charge_blade",
+      "slug": "charge-blade",
+      "nameEn": "Charge Blade",
+      "nameJa": "チャージアックス",
+      "nameZhTw": "充能斧",
+      "sortOrder": 10
+    },
+    {
+      "id": "insect_glaive",
+      "slug": "insect-glaive",
+      "nameEn": "Insect Glaive",
+      "nameJa": "操虫棍",
+      "nameZhTw": "操蟲棍",
+      "sortOrder": 11
+    },
+    {
+      "id": "light_bowgun",
+      "slug": "light-bowgun",
+      "nameEn": "Light Bowgun",
+      "nameJa": "ライトボウガン",
+      "nameZhTw": "輕弩",
+      "sortOrder": 12
+    },
+    {
+      "id": "heavy_bowgun",
+      "slug": "heavy-bowgun",
+      "nameEn": "Heavy Bowgun",
+      "nameJa": "ヘビィボウガン",
+      "nameZhTw": "重弩",
+      "sortOrder": 13
+    },
+    {
+      "id": "bow",
+      "slug": "bow",
+      "nameEn": "Bow",
+      "nameJa": "弓",
+      "nameZhTw": "弓",
+      "sortOrder": 14
+    }
+  ]
+}

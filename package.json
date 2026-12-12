@@ -1,0 +1,32 @@
+{
+  "name": "@talisman-vault/mhwilds",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Talisman evaluation and community board for Monster Hunter Wilds.",
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @talisman-vault/api --filter @talisman-vault/web dev",
+    "dev:api": "pnpm --filter @talisman-vault/api dev",
+    "dev:web": "pnpm --filter @talisman-vault/web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:generate": "pnpm --filter @talisman-vault/db generate",
+    "db:seed:sql": "pnpm --filter @talisman-vault/db seed:sql",
+    "db:migrate": "pnpm --filter @talisman-vault/api db:migrate",
+    "db:seed": "pnpm db:seed:sql && pnpm --filter @talisman-vault/api db:seed",
+    "db:reset": "pnpm --filter @talisman-vault/api db:reset && pnpm db:migrate && pnpm db:seed"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

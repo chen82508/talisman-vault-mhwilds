@@ -1,0 +1,7 @@
+pnpm-lock.yaml
+dist
+.wrangler
+packages/db/migrations
+packages/db/seeds/generated
+references
+docs

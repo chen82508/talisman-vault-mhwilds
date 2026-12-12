@@ -1,0 +1,24 @@
+{
+  "name": "@talisman-vault/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:migrate": "wrangler d1 migrations apply DB --local",
+    "db:seed": "wrangler d1 execute DB --local --file=../../packages/db/seeds/generated/mhwilds-base-v1.sql",
+    "db:reset": "rm -rf .wrangler/state/v3/d1"
+  },
+  "dependencies": {
+    "@talisman-vault/db": "workspace:*",
+    "@talisman-vault/shared": "workspace:*",
+    "hono": "^5.0.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261209.1",
+    "wrangler": "^4.173.1"
+  }
+}
