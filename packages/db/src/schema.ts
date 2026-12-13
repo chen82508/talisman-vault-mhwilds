@@ -53,15 +53,16 @@ export const talismanSlotRules = sqliteTable(
 );
 
 /**
- * 3. Skill Groups (The 10 skill pools: weapon 1..4, armor 1-slot 1..3, armor 2-slot 1..2, armor 3-slot 1)
+ * 3. Skill Groups (The 10 skill pools: weapon 1-slot 1, weapon 2-slot 1..2, weapon 3-slot 1,
+ * armor 1-slot 1..3, armor 2-slot 1..2, armor 3-slot 1. Pools are named by decoration size.)
  */
 export const skillGroups = sqliteTable(
   "skill_groups",
   {
     id: text("id").primaryKey(), // e.g., "weapon_skill_1", "armor_s1_1", "armor_s3_1"
     rulesetVersion: text("ruleset_version").notNull().default("base-v1"),
-    code: text("code").notNull(), // canonical code, e.g., "weapon-1"
-    nameEn: text("name_en").notNull(), // e.g., "Weapon Skill Pool 1"
+    code: text("code").notNull(), // canonical code, e.g., "weapon-1-1" (category-size-index)
+    nameEn: text("name_en").notNull(), // e.g., "Weapon Slot 1 Pool 1"
     nameJa: text("name_ja").notNull(), // Japanese display name
     nameZhTw: text("name_zh_tw").notNull(), // Traditional Chinese display name
     slotCategory: text("slot_category").notNull(), // "weapon" | "armor_1" | "armor_2" | "armor_3"

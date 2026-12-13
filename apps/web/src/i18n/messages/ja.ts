@@ -20,7 +20,7 @@ export const ja: Messages = {
   views: {
     overview: "概要",
     boards: "ティアボード",
-    rules: "スロット構成",
+    rules: "スキル抽選テーブル",
     skills: "スキルグループ",
   },
   tiers: {
@@ -49,8 +49,8 @@ export const ja: Messages = {
       skillPoolsHint: "武器4・防具6",
       skills: "スキル",
       skillsHint: "レベル別",
-      slotRules: "スロット構成",
-      slotRulesHint: "有効な組み合わせ",
+      rollPatterns: "抽選パターン",
+      rollPatternsHint: "有効なスキルグループの組み合わせ",
       weaponBoards: "武器ボード",
       weaponBoardsHint: "＋総合ボード",
     },
@@ -95,7 +95,7 @@ export const ja: Messages = {
       tier: "ティア",
       rarity: "レア度",
       skills: "スキル",
-      slots: "スロット",
+      slots: "装飾品スロット",
       weapons: "14武器",
       note: "メモ",
       reason: "判定理由",
@@ -106,8 +106,9 @@ export const ja: Messages = {
     weaponTierTooltip: (weapon, tier) => `${weapon}：${tier}`,
   },
   rules: {
-    title: "護石のスロット構成",
-    description: "各スロットに出現するスキルグループと、有効な装飾品スロットの組み合わせです。",
+    title: "護石のスキル抽選テーブル",
+    description:
+      "レア度ごとに、各スキル枠がどのスキルグループから抽選されるかと、同時に付く装飾品スロットの組み合わせです。",
     rarityLabel: "レア度",
     dropRate: (percent) => `排出率 ${percent}%`,
     combinations: (count) => `全${count}通り`,

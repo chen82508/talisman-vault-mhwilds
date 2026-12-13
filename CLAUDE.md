@@ -154,6 +154,13 @@ Constraints:
 
 Evaluate top-down; the first matching row wins.
 
+**Terminology — two different "slots"** (keep them distinct in code and UI copy):
+
+- **Skill pool size:** the decoration size of the skills in a pool. Weapon and armor pools are
+  both named by it: category, size, index (code `weapon-2-1`; localized names follow the same pattern).
+- **Decoration slots:** the slots on the talisman itself (`decorationPattern`, e.g. `[W111]`).
+  UI copy always calls these "decoration slots", never just "slots".
+
 **Roles:** `member` (nominate, vote, comment) · `squad_lead` and `admin` (set official weapon
 tiers) · `admin` (trigger full summary recalculation).
 
@@ -211,5 +218,10 @@ Resolve with the team before implementing the related phase; do not guess silent
   (`charm_id`, `weapon_id`, `user_id`). Decide before MVP (note: SQLite treats `NULL`
   `weapon_id` values as distinct in unique indexes).
 - **Votes vs. official tiers:** how community votes inform `weapon_charm_tiers` is undefined.
+- **Decoration slots in ratings (squad lead feedback):** proposal to rate only rarity + skill
+  combination and show decoration slots as a per-rarity theoretical maximum for reference.
+  Before changing `buildSignatureKey`, ratings, or the boards UI, confirm: (1) theoretical
+  maximum per rarity or per skill combination, (2) how to rank non-comparable patterns such
+  as `[3]` vs `[21]`, (3) whether ratings target skill combinations or individual skills.
 - **Spec file names:** `docs/` file names differ from those listed in
   `docs/repository_structure_claude_guide.md`, and `tier-and-summary-rules.md` does not exist.

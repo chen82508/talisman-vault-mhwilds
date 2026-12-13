@@ -23,7 +23,7 @@ export const en = {
   views: {
     overview: "Overview",
     boards: "Tier boards",
-    rules: "Slot rules",
+    rules: "Skill roll table",
     skills: "Skill pools",
   },
   tiers: {
@@ -52,8 +52,8 @@ export const en = {
       skillPoolsHint: "4 weapon · 6 armor",
       skills: "Skills",
       skillsHint: "incl. levels",
-      slotRules: "Slot rules",
-      slotRulesHint: "legal combinations",
+      rollPatterns: "Roll patterns",
+      rollPatternsHint: "legal skill pool combinations",
       weaponBoards: "Weapon boards",
       weaponBoardsHint: "+ summary board",
     },
@@ -97,7 +97,7 @@ export const en = {
       tier: "Tier",
       rarity: "Rarity",
       skills: "Skills",
-      slots: "Slots",
+      slots: "Decoration slots",
       weapons: "14 weapons",
       note: "Note",
       reason: "Reason",
@@ -108,16 +108,16 @@ export const en = {
     weaponTierTooltip: (weapon: string, tier: string) => `${weapon}: ${tier}`,
   },
   rules: {
-    title: "Talisman slot rules",
+    title: "Talisman skill roll table",
     description:
-      "Which skill pool can appear in each slot, and which decoration layouts are legal.",
+      "For each rarity: which skill pool each skill slot rolls from, and which decoration slots can come with it.",
     rarityLabel: "Rarity",
     dropRate: (percent: number) => `Drop rate ${percent}%`,
     combinations: (count: number) => `${count} combinations`,
     columns: {
       rule: "Rule",
-      slot: (n: number) => `Slot ${n}`,
-      decorations: "Decorations",
+      slot: (n: number) => `Skill ${n}`,
+      decorations: "Decoration slots",
     },
   },
   skills: {

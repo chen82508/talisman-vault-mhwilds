@@ -40,9 +40,9 @@ export function OverviewView() {
         />
         <StatTile label={t.stats.skills} value={referenceStats.skills} hint={t.stats.skillsHint} />
         <StatTile
-          label={t.stats.slotRules}
+          label={t.stats.rollPatterns}
           value={referenceStats.slotRules}
-          hint={t.stats.slotRulesHint}
+          hint={t.stats.rollPatternsHint}
         />
         <StatTile
           label={t.stats.weaponBoards}

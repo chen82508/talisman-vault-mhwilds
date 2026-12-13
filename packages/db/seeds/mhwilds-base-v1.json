@@ -47,11 +47,11 @@
     {
       "id": "weapon_skill_1",
       "rulesetVersion": "base-v1",
-      "code": "weapon-1",
+      "code": "weapon-1-1",
       "slotCategory": "weapon",
-      "nameEn": "Weapon Skill Pool 1",
-      "nameJa": "武器スキル-1",
-      "nameZhTw": "武器技能-1",
+      "nameEn": "Weapon Slot 1 Pool 1",
+      "nameJa": "武器1スロ-1",
+      "nameZhTw": "武器一洞-1",
       "sortOrder": 1,
       "skills": [
         {
@@ -355,11 +355,11 @@
     {
       "id": "weapon_skill_2",
       "rulesetVersion": "base-v1",
-      "code": "weapon-2",
+      "code": "weapon-2-1",
       "slotCategory": "weapon",
-      "nameEn": "Weapon Skill Pool 2",
-      "nameJa": "武器スキル-2",
-      "nameZhTw": "武器技能-2",
+      "nameEn": "Weapon Slot 2 Pool 1",
+      "nameJa": "武器2スロ-1",
+      "nameZhTw": "武器二洞-1",
       "sortOrder": 2,
       "skills": [
         {
@@ -671,12 +671,12 @@
     {
       "id": "weapon_skill_3",
       "rulesetVersion": "base-v1",
-      "code": "weapon-3",
+      "code": "weapon-3-1",
       "slotCategory": "weapon",
-      "nameEn": "Weapon Skill Pool 3",
-      "nameJa": "武器スキル-3",
-      "nameZhTw": "武器技能-3",
-      "sortOrder": 3,
+      "nameEn": "Weapon Slot 3 Pool 1",
+      "nameJa": "武器3スロ-1",
+      "nameZhTw": "武器三洞-1",
+      "sortOrder": 4,
       "skills": [
         {
           "id": "w3_attack_3",
@@ -955,12 +955,12 @@
     {
       "id": "weapon_skill_4",
       "rulesetVersion": "base-v1",
-      "code": "weapon-4",
+      "code": "weapon-2-2",
       "slotCategory": "weapon",
-      "nameEn": "Weapon Skill Pool 4",
-      "nameJa": "武器スキル-4",
-      "nameZhTw": "武器技能-4",
-      "sortOrder": 4,
+      "nameEn": "Weapon Slot 2 Pool 2",
+      "nameJa": "武器2スロ-2",
+      "nameZhTw": "武器二洞-2",
+      "sortOrder": 3,
       "skills": [
         {
           "id": "w4_attack_2",

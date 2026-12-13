@@ -56,7 +56,7 @@ follow in the MVP.
   (4 rarities, 10 skill pools, 277 skills, 29 slot rules, 14 weapons).
 - `GET /api/v1/health` reporting Worker and D1 status.
 - Shared, tested domain logic: summary-tier computation, charm rule validation, signature keys.
-- Web preview with four views — Overview, Tier boards, Slot rules, Skill pools — fully
+- Web preview with four views — Overview, Tier boards, Skill roll table, Skill pools — fully
   localized in Japanese (default), Traditional Chinese, and English, including the page title.
   Tier boards use **labeled sample ratings** until the Phase 2 API is available.
 
