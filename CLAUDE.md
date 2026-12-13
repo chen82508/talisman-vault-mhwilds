@@ -186,7 +186,15 @@ pnpm db:generate      # Drizzle migration from schema changes
 pnpm db:migrate       # apply migrations to local D1
 pnpm db:seed          # regenerate seed SQL and upsert it into local D1 (idempotent)
 pnpm db:reset         # wipe local D1, then migrate and seed
+
+pnpm cf:login         # authorize Wrangler with Cloudflare (once per machine)
+pnpm deploy:web       # build and upload apps/web to Cloudflare Pages
 ```
+
+Deployment: Demo v1 ships only the static web app to Cloudflare Pages (project
+`talisman-vault`, config in `apps/web/wrangler.jsonc`). `main` deploys to production; other
+branches get preview URLs. The API Worker and remote D1 are not deployed until Phase 2.
+Never run a deploy without the user's explicit request.
 
 Single package: `pnpm --filter @talisman-vault/<shared|db|api|web> <script>`.
 

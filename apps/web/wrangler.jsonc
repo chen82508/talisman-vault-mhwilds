@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Cloudflare Pages project for the static web app.
+  // `wrangler pages deploy` uploads `pages_build_output_dir` to this project.
+  // The Git branch decides the target: the production branch (main) updates the
+  // production URL; any other branch gets a preview URL (<branch>.<project>.pages.dev).
+  "name": "talisman-vault",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-01",
+}

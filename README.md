@@ -19,6 +19,7 @@ follow in the MVP.
 - [Repository Layout](#repository-layout)
 - [Getting Started](#getting-started)
 - [Database & Seed Workflow](#database--seed-workflow)
+- [Deployment](#deployment)
 - [API Overview](#api-overview)
 - [Data Model Overview](#data-model-overview)
 - [Domain Rules](#domain-rules)
@@ -228,6 +229,44 @@ pnpm db:reset                      # wipe local D1, migrate, and seed
 
 > **(planned)** Remote D1: create the database with `wrangler d1 create talisman-vault`, put its
 > ID in `apps/api/wrangler.jsonc`, and run the same commands with `--remote`.
+
+---
+
+## Deployment
+
+Demo v1 deploys only the **web app**, as a static site on Cloudflare Pages. It needs no API,
+database, or secrets: reference data is bundled at build time.
+
+| Item              | Value                                        |
+| ----------------- | -------------------------------------------- |
+| Pages project     | `talisman-vault` (`apps/web/wrangler.jsonc`) |
+| Production URL    | `https://talisman-vault.pages.dev`           |
+| Production branch | `main`                                       |
+| Preview URLs      | `https://<branch>.talisman-vault.pages.dev`  |
+
+### First-time setup
+
+```bash
+pnpm cf:login         # opens the browser to authorize Wrangler with your Cloudflare account
+pnpm cf:whoami        # confirm the account
+```
+
+### Deploy
+
+```bash
+pnpm deploy:web       # build apps/web and upload it to Cloudflare Pages
+```
+
+The current Git branch decides the target: on `main` it updates the production URL; on any
+other branch it creates a preview URL, which is useful for sharing design alternatives
+without touching production. The first run asks to create the project; use `main` as the
+production branch. If the project name is taken, change `name` in `apps/web/wrangler.jsonc`.
+
+> **(planned)**
+>
+> - Git-connected automatic deploys (verify Cloudflare's build image supports pnpm 12 first).
+> - API Worker and remote D1 deployment from Phase 2 (see
+>   [Database & Seed Workflow](#database--seed-workflow)).
 
 ---
 
