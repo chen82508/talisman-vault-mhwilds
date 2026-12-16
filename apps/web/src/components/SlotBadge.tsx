@@ -35,3 +35,34 @@ export function SlotBadge({ pattern, className }: { pattern: string; className?:
     </span>
   );
 }
+
+/**
+ * A list of decoration slot patterns, each framed in its own chip so neighboring
+ * combinations stay distinct. The chip matches `PoolChip` so the two sit well together.
+ */
+export function SlotComboList({
+  patterns,
+  layout = "row",
+}: {
+  patterns: readonly string[];
+  /** `row` wraps chips inline (table cells); `column` stacks one combination per line. */
+  layout?: "row" | "column";
+}) {
+  return (
+    <ul
+      className={cx(
+        "flex gap-1.5",
+        layout === "column" ? "flex-col items-start" : "flex-wrap items-center",
+      )}
+    >
+      {patterns.map((p) => (
+        <li
+          key={p}
+          className="inline-flex rounded-md bg-zinc-50 px-1.5 py-0.5 ring-1 ring-zinc-200"
+        >
+          <SlotBadge pattern={p} />
+        </li>
+      ))}
+    </ul>
+  );
+}

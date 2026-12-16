@@ -2,7 +2,7 @@ import { TIERS, type PromotionReason, type Tier } from "@talisman-vault/shared";
 import { referenceStats, rulesets } from "../data/reference";
 import { boardCharms } from "../data/sample-charms";
 import { useLocale } from "../i18n/locale";
-import { SlotBadge } from "../components/SlotBadge";
+import { SlotComboList } from "../components/SlotBadge";
 import { Card, CardHeader, StatTile, TIER_STYLES, TierBadge, cx } from "../components/ui";
 
 const RARITY_BAR = ["bg-zinc-400", "bg-sky-500", "bg-violet-500", "bg-amber-400"];
@@ -78,16 +78,12 @@ export function OverviewView() {
                     </span>
                   </div>
                   <p className="mt-1 truncate text-xs text-zinc-500">{name(r)}</p>
-                  <ul className="mt-3 flex flex-col items-start gap-1.5">
-                    {[...new Set(r.slotRules.flatMap((s) => s.validDecorations))].map((p) => (
-                      <li
-                        key={p}
-                        className="rounded-md bg-zinc-50 px-1.5 py-1 ring-1 ring-zinc-200/70"
-                      >
-                        <SlotBadge pattern={p} />
-                      </li>
-                    ))}
-                  </ul>
+                  <div className="mt-3">
+                    <SlotComboList
+                      layout="column"
+                      patterns={[...new Set(r.slotRules.flatMap((s) => s.validDecorations))]}
+                    />
+                  </div>
                 </div>
               ))}
             </div>

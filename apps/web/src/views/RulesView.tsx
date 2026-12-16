@@ -3,7 +3,7 @@ import { useState } from "react";
 import { rulesets } from "../data/reference";
 import { useLocale } from "../i18n/locale";
 import { CategoryDot, PoolChip } from "../components/SkillChip";
-import { SlotBadge } from "../components/SlotBadge";
+import { SlotComboList } from "../components/SlotBadge";
 import { Card, CardHeader, SegmentedControl } from "../components/ui";
 
 export function RulesView() {
@@ -68,11 +68,7 @@ export function RulesView() {
                       <PoolChip groupId={rule.slot3GroupId} />
                     </td>
                     <td className="py-2.5 pr-5 pl-3">
-                      <div className="flex flex-wrap gap-1.5">
-                        {rule.validDecorations.map((p) => (
-                          <SlotBadge key={p} pattern={p} />
-                        ))}
-                      </div>
+                      <SlotComboList patterns={rule.validDecorations} />
                     </td>
                   </tr>
                 ))}
