@@ -32,3 +32,62 @@
     letter-spacing: 0.02em;
   }
 }
+
+/*
+ * Decoration slot icons (see components/SlotBadge.tsx). Each slot stacks three layers:
+ *   ::before          size icon with a soft outline (drop-shadow)
+ *   .deco-slot-front  the same size icon blended with `darken` to restore its colors
+ *   ::after           weapon/armor type icon in the top-right corner
+ * Sizes are in `em`, so the slot scales with the surrounding font size.
+ */
+@layer components {
+  .deco-slot {
+    --deco-size-icon: url("./assets/icons/decoration-slots/1-0.png");
+    --deco-type-icon: url("./assets/icons/decoration-slots/deco-armor.png");
+    position: relative;
+    display: inline-block;
+    flex: none;
+    width: 1.8em;
+    height: 1.5em;
+  }
+
+  .deco-slot[data-size="2"] {
+    --deco-size-icon: url("./assets/icons/decoration-slots/2-0.png");
+  }
+  .deco-slot[data-size="3"] {
+    --deco-size-icon: url("./assets/icons/decoration-slots/3-0.png");
+  }
+  .deco-slot[data-kind="weapon"] {
+    --deco-type-icon: url("./assets/icons/decoration-slots/deco-weapon.png");
+  }
+
+  .deco-slot::before,
+  .deco-slot-front {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1.65em; /* 33×30 source aspect ratio at 1.5em tall */
+    height: 1.5em;
+    background: var(--deco-size-icon) left center / contain no-repeat;
+  }
+
+  .deco-slot::before {
+    content: "";
+    filter: drop-shadow(0 0 0.06em rgb(0 0 0 / 0.35));
+  }
+
+  .deco-slot-front {
+    mix-blend-mode: darken;
+  }
+
+  .deco-slot::after {
+    content: "";
+    position: absolute;
+    top: -2%;
+    right: -5%;
+    width: 0.8em;
+    height: 60%;
+    background: var(--deco-type-icon) right top / contain no-repeat;
+    filter: drop-shadow(0 0 0.08em rgb(0 0 0 / 0.4));
+  }
+}

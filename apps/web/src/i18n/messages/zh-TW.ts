@@ -33,6 +33,10 @@ export const zhTW: Messages = {
     armor_2: "防具二洞",
     armor_3: "防具三洞",
   },
+  decorationSlots: {
+    weapon: (size) => `武器裝飾品洞 Lv${size}`,
+    armor: (size) => `防具裝飾品洞 Lv${size}`,
+  },
   promotionReasons: {
     weapon_s: "有武器評為 S",
     multi_a_3plus: "3 把以上評為 A",
