@@ -55,6 +55,11 @@ still follows the rules above.
   needs to be shared.
 - Never commit secrets. Worker secrets (e.g. MVP Discord OAuth credentials) go in
   `apps/api/.dev.vars` (ignored); only `.env.example` is tracked.
+- **Branch flow:** `main` and `development` are protected; never commit to them directly.
+  Cut every feature branch from `development` and open its PR against `development`
+  (`gh pr create --base development`), even if a tool suggests `main`. `main` only receives
+  merges from `development` after the changes are verified there, and only on the
+  maintainer's request.
 
 ## Source-of-Truth Specs
 
