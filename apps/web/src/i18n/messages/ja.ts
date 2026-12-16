@@ -33,6 +33,10 @@ export const ja: Messages = {
     armor_2: "防具スキル・2スロ",
     armor_3: "防具スキル・3スロ",
   },
+  decorationSlots: {
+    weapon: (size) => `武器スロット Lv${size}`,
+    armor: (size) => `防具スロット Lv${size}`,
+  },
   promotionReasons: {
     weapon_s: "S評価の武器あり",
     multi_a_3plus: "A評価が3武器以上",

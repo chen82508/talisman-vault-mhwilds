@@ -78,11 +78,16 @@ export function OverviewView() {
                     </span>
                   </div>
                   <p className="mt-1 truncate text-xs text-zinc-500">{name(r)}</p>
-                  <div className="mt-2 flex flex-wrap gap-1">
+                  <ul className="mt-3 flex flex-col items-start gap-1.5">
                     {[...new Set(r.slotRules.flatMap((s) => s.validDecorations))].map((p) => (
-                      <SlotBadge key={p} pattern={p} />
+                      <li
+                        key={p}
+                        className="rounded-md bg-zinc-50 px-1.5 py-1 ring-1 ring-zinc-200/70"
+                      >
+                        <SlotBadge pattern={p} />
+                      </li>
                     ))}
-                  </div>
+                  </ul>
                 </div>
               ))}
             </div>
