@@ -36,6 +36,10 @@ export const en = {
     armor_2: "Armor · 2-slot",
     armor_3: "Armor · 3-slot",
   } satisfies Record<SlotCategory, string>,
+  decorationSlots: {
+    weapon: (size: number) => `Weapon decoration slot, size ${size}`,
+    armor: (size: number) => `Armor decoration slot, size ${size}`,
+  },
   promotionReasons: {
     weapon_s: "A weapon rates S",
     multi_a_3plus: "3+ weapons rate A",
